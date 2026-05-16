@@ -4,8 +4,22 @@
   "version": "1.0.0",
   "description": "Copy ChatGPT conversation history into a structured Markdown format.",
   "permissions": [
-    "clipboardWrite",
     "clipboardRead"
+  ],
+  "host_permissions": [
+    "http://localhost:3131/*",
+    "http://127.0.0.1:3131/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "page-bridge.js"
+      ],
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ]
+    }
   ],
   "content_scripts": [
     {
