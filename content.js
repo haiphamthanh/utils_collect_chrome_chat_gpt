@@ -408,9 +408,13 @@
     }
   }
 
+  function scrollToBottom(root) {
+    const maxScrollTop = Math.max(0, root.scrollHeight - root.clientHeight);
+    root.scrollTo({ top: maxScrollTop });
+  }
+
   async function scanConversation() {
     const root = getScrollRoot();
-    const startingScrollTop = root.scrollTop;
     const state = {
       count: 0,
       signatures: new Set(),
@@ -421,31 +425,11 @@
       setStatus("Dang cuon len dau cuoc hoi thoai");
       await scrollToTop(root);
       await delay(SCAN_SETTLE_DELAY_MS);
-
-      const step = getScrollStep(root);
-      let stablePasses = 0;
-
-      while (stablePasses < 2) {
-        const added = await collectVisibleChats(state, session.sessionId);
-        setStatus(`Dang quet: ${state.count} chat, moi them ${added}`);
-
-        const before = root.scrollTop;
-        const maxScrollTop = Math.max(0, root.scrollHeight - root.clientHeight);
-        const nextTop = Math.min(maxScrollTop, before + step);
-        root.scrollTo({ top: nextTop });
-        await delay(SCAN_SETTLE_DELAY_MS);
-
-        if (root.scrollTop === before || root.scrollTop >= maxScrollTop) {
-          stablePasses += 1;
-        } else {
-          stablePasses = 0;
-        }
-      }
-
-      await collectVisibleChats(state, session.sessionId);
+      const added = await collectVisibleChats(state, session.sessionId);
+      setStatus(`Dang quet: ${state.count} chat, moi them ${added}`);
       return finalizeServerSession(session.sessionId);
     } finally {
-      root.scrollTo({ top: startingScrollTop });
+      scrollToBottom(root);
     }
   }
 
