@@ -1,0 +1,2127 @@
+<div
+  class="@container/main relative flex min-w-0 flex-1 flex-col -translate-y-[calc(env(safe-area-inset-bottom,0px)/2)] pt-[calc(env(safe-area-inset-bottom,0px)/2)]"
+>
+  <div
+    data-scroll-root=""
+    class="@w-sm/main:[scrollbar-gutter:var(--stage-scroll-gutter)] touch:[scrollbar-width:none] group/scroll-root relative flex min-h-0 min-w-0 flex-1 flex-col [scrollbar-gutter:stable] not-print:overflow-x-clip not-print:overflow-y-auto group-data-stream-active/scroll-root:[overflow-anchor:none] scroll-pt-(--header-height) [--sticky-padding-top:var(--header-height)] [--sticky-padding-bottom:0px] [--scroll-root-safe-area-inset-top:calc(var(--sticky-padding-top)+env(safe-area-inset-top,0px))] [--scroll-root-safe-area-inset-bottom:calc(var(--sticky-padding-bottom)+var(--screen-keyboard-height,0px)+env(safe-area-inset-bottom,0px))] [--scroll-root-safe-area-height:calc(100lvh-var(--scroll-root-safe-area-inset-top)-var(--scroll-root-safe-area-inset-bottom))] has-data-[fixed-header=less-than-xl]:@w-xl/main:scroll-pt-0 has-data-[fixed-header=less-than-xl]:@w-xl/main:[--sticky-padding-top:0px] has-data-[fixed-header=less-than-xxl]:@w-2xl/main:scroll-pt-0 has-data-[fixed-header=less-than-xxl]:@w-2xl/main:[--sticky-padding-top:0px]"
+    style="--sticky-padding-bottom: 87.99479675292969px"
+    data-scroll-from-end=""
+  >
+    <header
+      id="page-header"
+      data-fixed-header="always"
+      class="draggable no-draggable-children p-2 touch:p-2.5 flex items-center justify-between z-20 h-header-height bg-token-bg-primary dark-oled:bg-token-bg-secondary-surface pointer-events-none select-none [view-transition-name:var(--vt-page-header)] *:pointer-events-auto transition-none motion-safe:transition-none sharp-edge-on-scroll-start sticky top-0 data-[fixed-header=less-than-xxl]:@w-2xl/main:bg-transparent data-[fixed-header=less-than-xxl]:@w-2xl/main:shadow-none! data-[fixed-header=less-than-xl]:@w-xl/main:bg-transparent data-[fixed-header=less-than-xl]:@w-xl/main:shadow-none! [box-shadow:var(--sharp-edge-top-shadow-placeholder)] group-data-scroll-from-top/scroll-root:[box-shadow:var(--sharp-edge-top-shadow)]"
+    >
+      <div
+        class="pointer-events-none absolute start-0 flex flex-col items-center gap-2 lg:start-1/2 ltr:-translate-x-1/2 rtl:translate-x-1/2"
+      ></div>
+      <div
+        class="pointer-events-none! flex flex-1 items-center *:pointer-events-auto"
+      >
+        <div class="flex items-center">
+          <span
+            ><a
+              aria-label="Open To make util projects project"
+              class="hover:bg-token-bg-tertiary focus-visible:outline-token-outline-primary text-token-text-secondary inline-flex items-center justify-center rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ms-2 h-9 gap-2 px-2"
+              href="/g/g-p-6a081fb0df948191bd4f44b424a2c66d-to-make-util-projects/project"
+              data-discover="true"
+              ><div class="flex items-center gap-1.5">
+                <div data-testid="project-folder-icon" class="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    aria-label="Default color, black in light mode, white in dark mode Folder"
+                    class="icon"
+                  >
+                    <use
+                      href="/cdn/assets/sprites-core-b2090418.svg#61ee0c"
+                      fill="currentColor"
+                    ></use>
+                  </svg>
+                </div>
+                <span
+                  class="text-token-text-primary max-w-[14rem] truncate text-lg"
+                  >To make util projects</span
+                >
+              </div></a
+            ></span
+          >
+        </div>
+        <div class="flex items-center gap-2"></div>
+        <div class="block lg:hidden"></div>
+      </div>
+      <div
+        class="flex items-center justify-center gap-3 overflow-x-hidden"
+        data-testid="thread-header-right-actions-container"
+      >
+        <div class="shrink-0"></div>
+        <div
+          class="flex items-center justify-end [scrollbar-width:none] overflow-x-hidden"
+          data-testid="thread-header-right-actions"
+        >
+          <div class="flex items-center" id="conversation-header-actions">
+            <button
+              class="btn relative group-focus-within/dialog:focus-visible:[outline-width:1.5px] group-focus-within/dialog:focus-visible:[outline-offset:2.5px] group-focus-within/dialog:focus-visible:[outline-style:solid] group-focus-within/dialog:focus-visible:[outline-color:var(--text-primary)] btn-ghost text-token-text-primary hover:bg-token-surface-hover keyboard-focused:bg-token-surface-hover rounded-lg max-sm:hidden"
+              aria-label="Share"
+              data-testid="share-chat-button"
+              style="view-transition-name: var(--vt_share_chat_wide_button)"
+            >
+              <div class="flex w-full items-center justify-center gap-1.5">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  aria-label=""
+                  class="-ms-0.5 icon"
+                >
+                  <use
+                    href="/cdn/assets/sprites-core-b2090418.svg#630ca2"
+                    fill="currentColor"
+                  ></use></svg
+                >Share
+              </div>
+            </button>
+            <div class="flex items-center">
+              <div
+                class="relative"
+                type="button"
+                id="radix-_r_31q_"
+                aria-haspopup="menu"
+                aria-expanded="false"
+                data-state="closed"
+              >
+                <button
+                  aria-label="Open conversation options"
+                  data-testid="conversation-options-button"
+                  class="text-token-text-primary contrast-high:not-dark:keyboard-focused:focus-ring no-draggable hover:bg-token-surface-hover keyboard-focused:bg-token-surface-hover touch:h-10 touch:w-10 flex h-9 w-9 items-center justify-center rounded-lg outline-none disabled:opacity-50"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    aria-hidden="true"
+                    class="icon"
+                  >
+                    <use
+                      href="/cdn/assets/sprites-core-b2090418.svg#f6d0e2"
+                      fill="currentColor"
+                    ></use>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="min-h-0 flex-1" id="main" tabindex="-1" z-index="-1">
+      <div
+        id="thread"
+        class="group/thread flex flex-col min-h-full"
+        style="--thread-show-context-pct: 1/3"
+      >
+        <div
+          role="presentation"
+          class="composer-parent flex flex-1 flex-col focus-visible:outline-0"
+        >
+          <div
+            class="relative basis-auto flex-col -mb-(--composer-overlap-px) pb-(--composer-overlap-px) [--composer-overlap-px:28px] grow flex"
+          >
+            <div class="flex flex-col text-sm">
+              <div class="qMYqUG_convSearchResultHighlightRoot">
+                <span style="display: none"></span>
+                <div
+                  class=""
+                  data-turn-id-container="51c8c087-0555-4cf0-8acd-37454c5242fd"
+                  data-is-intersecting="true"
+                >
+                  <div class="relative w-full overflow-visible">
+                    <section
+                      class="text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-(--header-height)"
+                      dir="auto"
+                      data-turn-id="51c8c087-0555-4cf0-8acd-37454c5242fd"
+                      data-turn-id-container="51c8c087-0555-4cf0-8acd-37454c5242fd"
+                      data-testid="conversation-turn-1"
+                      data-scroll-anchor="false"
+                      data-turn="user"
+                    >
+                      <h4 class="sr-only select-none">You said:</h4>
+                      <div
+                        class="text-base my-auto mx-auto pt-3 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)"
+                      >
+                        <div
+                          class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col"
+                        >
+                          <div class="flex max-w-full flex-col gap-4 grow">
+                            <div
+                              data-message-author-role="user"
+                              data-message-id="51c8c087-0555-4cf0-8acd-37454c5242fd"
+                              dir="auto"
+                              class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1"
+                            >
+                              <div
+                                class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start"
+                              >
+                                <div
+                                  class="flex flex-col w-fit max-w-(--user-chat-width,70%) items-start self-end rtl:items-end rtl:self-start"
+                                >
+                                  <div
+                                    class="user-message-bubble-color corner-superellipse/0.98 relative min-w-0 overflow-hidden rounded-[22px] px-4 py-2.5 leading-6 w-full"
+                                  >
+                                    <div
+                                      data-custom-highlighting-behavior="boundary"
+                                      class="A_HxFq_root"
+                                      data-testid="collapsible-user-message-root"
+                                    >
+                                      <input
+                                        id="_r_31t_"
+                                        aria-controls="_r_31s_"
+                                        class="A_HxFq_toggleCheckbox"
+                                        data-testid="collapsible-user-message-toggle-checkbox"
+                                        type="checkbox"
+                                      />
+                                      <div
+                                        id="_r_31s_"
+                                        data-testid="collapsible-user-message-content"
+                                        class="A_HxFq_content"
+                                      >
+                                        <div
+                                          class="max-w-full min-w-0 [overflow-wrap:anywhere] whitespace-pre-wrap"
+                                        >
+                                          1. Tôi cần bạn lấy nội dung share và
+                                          chuẩn hoá lại thành documents. 2. Bạn
+                                          cần đặt tên cho thông tin cần lưu. 3.
+                                          Lưu lại thông tin theo template
+                                          <code class="user-message-inline-code"
+                                            >abx.template</code
+                                          >
+
+                                          Giúp tôi định nghĩa
+                                          <code class="user-message-inline-code"
+                                            >abx.template</code
+                                          >
+                                          sao cho - 1 mục: đường dẫn mà bạn đã
+                                          thu thập, thông tin tác giả - 1 mục:
+                                          dùng template này khi nào - 1 mục:
+                                          description về nội dung - 1 mục: Nội
+                                          dung chi tiết (được chuẩn hoá dựa trên
+                                          nội dung raw). - 1 mục: Nội dung raw
+                                          đã thu thập File template sử dụng các
+                                          số để đánh dấu các đề mục, sử dụng
+                                          format của markdown để thực hiện phân
+                                          cấp: Ví dụ: # (cấp 1), ## (cấp 2), ##
+                                          (cấp 3)
+                                        </div>
+                                      </div>
+                                      <label
+                                        for="_r_31t_"
+                                        class="A_HxFq_toggleControl select-none"
+                                        data-testid="collapsible-user-message-toggle"
+                                        ><span class="A_HxFq_showMoreLabel"
+                                          >Show more</span
+                                        ><span class="A_HxFq_showLessLabel"
+                                          >Show less</span
+                                        ><svg
+                                          xmlns="http://www.w3.org/2000/svg"
+                                          width="16"
+                                          height="16"
+                                          aria-hidden="true"
+                                          class="A_HxFq_toggleIcon"
+                                        >
+                                          <use
+                                            href="/cdn/assets/sprites-core-b2090418.svg#ba3792"
+                                            fill="currentColor"
+                                          ></use></svg
+                                      ></label>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="z-0 flex justify-end">
+                            <div
+                              aria-label="Your message actions"
+                              class="touch:-me-2 touch:-ms-3.5 -ms-2.5 -me-1 flex flex-wrap items-center gap-y-4 p-1 select-none focus-within:transition-none hover:transition-none touch:pointer-events-auto touch:opacity-100 duration-300 group-hover/turn-messages:delay-300 pointer-events-none opacity-0 motion-safe:transition-opacity group-hover/turn-messages:pointer-events-auto group-hover/turn-messages:opacity-100 group-focus-within/turn-messages:pointer-events-auto group-focus-within/turn-messages:opacity-100 has-data-[state=open]:pointer-events-auto has-data-[state=open]:opacity-100"
+                              role="group"
+                              tabindex="-1"
+                              style="mask-position: 0% 0%"
+                            >
+                              <button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Copy message"
+                                data-testid="copy-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#ce3544"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Edit message"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#6d87e1"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span>
+                              </button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <span class="sr-only"><br /></span>
+                    </section>
+                    <div class="contents"></div>
+                  </div>
+                </div>
+                <div
+                  class=""
+                  data-turn-id-container="request-WEB:3823da5a-314b-439d-8828-a41ff722d868-0"
+                  data-is-intersecting="true"
+                >
+                  <div class="relative w-full overflow-visible">
+                    <section
+                      class="text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]"
+                      dir="auto"
+                      data-turn-id="request-WEB:3823da5a-314b-439d-8828-a41ff722d868-0"
+                      data-turn-id-container="request-WEB:3823da5a-314b-439d-8828-a41ff722d868-0"
+                      data-testid="conversation-turn-2"
+                      data-scroll-anchor="false"
+                      data-turn="assistant"
+                    >
+                      <h4 class="sr-only select-none">ChatGPT said:</h4>
+                      <div
+                        class="text-base my-auto mx-auto [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)"
+                      >
+                        <div
+                          class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn"
+                        >
+                          <div class="flex max-w-full flex-col gap-4 grow">
+                            <div
+                              data-message-author-role="assistant"
+                              data-message-id="32c9c14a-9a99-4c6b-b3b3-737fd32b0416"
+                              dir="auto"
+                              data-message-model-slug="gpt-5-5"
+                              class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1"
+                            >
+                              <div
+                                class="flex w-full flex-col gap-1 empty:hidden"
+                              >
+                                <div
+                                  class="markdown prose dark:prose-invert wrap-break-word w-full dark markdown-new-styling"
+                                >
+                                  <pre
+                                    class="overflow-visible! px-0!"
+                                    data-start="0"
+                                    data-end="1373"
+                                  ><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>Markdown</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span># abx.template</span><br><br><span>## 1. Metadata</span><br><br><span>### 1.1 Title</span><br><span>&gt; Tên chuẩn hoá của tài liệu / chủ đề được lưu</span><br><br><span>### 1.2 Source</span><br><span>- URL:</span><br><span>- Platform:</span><br><span>- Collected At:</span><br><span>- Language:</span><br><br><span>### 1.3 Author Information</span><br><span>- Author Name:</span><br><span>- Author Profile:</span><br><span>- Organization / Company:</span><br><span>- Published Date:</span><br><br><span>### 1.4 Tags</span><br><span>- #tag-1</span><br><span>- #tag-2</span><br><br><span>---</span><br><br><span>## 2. Usage Context</span><br><br><span>### 2.1 Use Cases</span><br><span>&gt; Template này được sử dụng khi nào</span><br><br><span>Ví dụ:</span><br><span>- Chuẩn hoá nội dung từ bài viết chia sẻ kỹ thuật</span><br><span>- Lưu lại knowledge base nội bộ</span><br><span>- Tổng hợp nghiên cứu từ nhiều nguồn</span><br><span>- Chuyển đổi raw notes thành tài liệu chuẩn</span><br><span>- Làm tài liệu onboarding hoặc reference</span><br><br><span>### 2.2 Target Audience</span><br><span>- Developer</span><br><span>- QA</span><br><span>- DevOps</span><br><span>- Product Team</span><br><span>- Internal Knowledge Sharing</span><br><br><span>### 2.3 Expected Output</span><br><span>&gt; Sau khi chuẩn hoá cần đạt được gì</span><br><br><span>Ví dụ:</span><br><span>- Nội dung dễ đọc</span><br><span>- Có cấu trúc rõ ràng</span><br><span>- Có thể tìm kiếm lại</span><br><span>- Có thể tái sử dụng cho AI / RAG / Search</span><br><br><span>---</span><br><br><span>## 3. Description</span><br><br><span>### 3.1 Summary</span><br><span>&gt; Mô tả ngắn gọn về nội dung</span><br><br><span>### 3.2 Key Topics</span><br><span>- Topic 1</span><br><span>- Topic 2</span><br><span>- Topic 3</span><br><br><span>### 3.3 Important Notes</span><br><span>- Note 1</span><br><span>- Note 2</span><br><br><span>---</span><br><br><span>## 4. Standardized Content</span><br><br><span>### 4.1 Problem / Context</span><br><span>&gt; Vấn đề hoặc bối cảnh được đề cập</span><br><br><span>### 4.2 Main Concepts</span><br><span>&gt; Các ý chính được chuẩn hoá từ raw content</span><br><br><span>#### 4.2.1 Concept A</span><br><span>- Giải thích</span><br><span>- Ý nghĩa</span><br><span>- Ví dụ</span><br><br><span>#### 4.2.2 Concept B</span><br><span>- Giải thích</span><br><span>- Ý nghĩa</span><br><span>- Ví dụ</span><br><br><span>### 4.3 Workflow / Process</span><br><br><span>```text</span><br><span>Step 1</span><br><span>  -&gt; Step 2</span><br><span>      -&gt; Step 3</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="" style="width: 100%; transform: none;"></div></div></div></div></div></pre>
+                                  <h3 data-start="1375" data-end="1397">
+                                    4.4 Best Practices
+                                  </h3>
+                                  <ul data-start="1398" data-end="1423">
+                                    <li data-start="1398" data-end="1410">
+                                      <p data-start="1400" data-end="1410">
+                                        Practice 1
+                                      </p>
+                                    </li>
+                                    <li data-start="1411" data-end="1423">
+                                      <p data-start="1413" data-end="1423">
+                                        Practice 2
+                                      </p>
+                                    </li>
+                                  </ul>
+                                  <h3 data-start="1425" data-end="1452">
+                                    4.5 Risks / Limitations
+                                  </h3>
+                                  <ul data-start="1453" data-end="1470">
+                                    <li data-start="1453" data-end="1461">
+                                      <p data-start="1455" data-end="1461">
+                                        Risk 1
+                                      </p>
+                                    </li>
+                                    <li data-start="1462" data-end="1470">
+                                      <p data-start="1464" data-end="1470">
+                                        Risk 2
+                                      </p>
+                                    </li>
+                                  </ul>
+                                  <h3 data-start="1472" data-end="1513">
+                                    4.6 Recommended Architecture / Design
+                                  </h3>
+                                  <blockquote data-start="1514" data-end="1561">
+                                    <p data-start="1516" data-end="1561">
+                                      Kiến trúc hoặc cách triển khai được chuẩn
+                                      hoá
+                                    </p>
+                                  </blockquote>
+                                  <h3 data-start="1563" data-end="1593">
+                                    4.7 Example Implementation
+                                  </h3>
+                                  <h4 data-start="1595" data-end="1609">
+                                    Example 1
+                                  </h4>
+                                  <pre
+                                    class="overflow-visible! px-0!"
+                                    data-start="1610"
+                                    data-end="1635"
+                                  ><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>Bash</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span class="ͼt"># sample code</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="" style="width: 100%; transform: none;"></div></div></div></div></div></pre>
+                                  <h4 data-start="1637" data-end="1651">
+                                    Example 2
+                                  </h4>
+                                  <pre
+                                    class="overflow-visible! px-0!"
+                                    data-start="1652"
+                                    data-end="1684"
+                                  ><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>JSON</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>{</span><br><span>  "sample": </span><span class="ͼy">true</span><br><span>}</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="" style="width: 100%; transform: none;"></div></div></div></div></div></pre>
+                                  <h3 data-start="1686" data-end="1705">
+                                    4.8 Final Notes
+                                  </h3>
+                                  <blockquote data-start="1706" data-end="1734">
+                                    <p data-start="1708" data-end="1734">
+                                      Kết luận hoặc đề xuất thêm
+                                    </p>
+                                  </blockquote>
+                                  <hr data-start="1736" data-end="1739" />
+                                  <h2 data-start="1741" data-end="1758">
+                                    5. Raw Content
+                                  </h2>
+                                  <h3 data-start="1760" data-end="1791">
+                                    5.1 Original Shared Content
+                                  </h3>
+                                  <blockquote data-start="1792" data-end="1831">
+                                    <p data-start="1794" data-end="1831">
+                                      Nội dung raw được thu thập nguyên bản
+                                    </p>
+                                  </blockquote>
+                                  <pre
+                                    class="overflow-visible! px-0!"
+                                    data-start="1833"
+                                    data-end="1866"
+                                  ><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>raw</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>PASTE RAW CONTENT HERE</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="" style="width: 100%; transform: none;"></div></div></div></div></div></pre>
+                                  <h3 data-start="1868" data-end="1897">
+                                    5.2 Additional References
+                                  </h3>
+                                  <ul data-start="1898" data-end="1913">
+                                    <li data-start="1898" data-end="1905">
+                                      <p data-start="1900" data-end="1905">
+                                        Ref 1
+                                      </p>
+                                    </li>
+                                    <li data-start="1906" data-end="1913">
+                                      <p data-start="1908" data-end="1913">
+                                        Ref 2
+                                      </p>
+                                    </li>
+                                  </ul>
+                                  <h3 data-start="1915" data-end="1939">
+                                    5.3 Extraction Notes
+                                  </h3>
+                                  <blockquote data-start="1940" data-end="1993">
+                                    <p data-start="1942" data-end="1993">
+                                      Ghi chú trong quá trình thu thập hoặc
+                                      parse dữ liệu
+                                    </p>
+                                  </blockquote>
+                                  <hr data-start="1995" data-end="1998" />
+                                  <pre
+                                    class="overflow-visible! px-0!"
+                                    data-start="1999"
+                                    data-end="2002"
+                                    data-is-last-node=""
+                                  ><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"><button class="flex gap-1 items-center select-none pointer-events-auto py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div><div class="relative"><div class="pe-11 pt-3" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="" style="width: 100%; transform: none;"></div></div></div></div></div></pre>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="z-0 flex min-h-[46px] justify-start">
+                            <div
+                              aria-label="Response actions"
+                              class="touch:-me-2 touch:-ms-3.5 -ms-2.5 -me-1 flex flex-wrap items-center gap-y-4 p-1 select-none touch:w-[calc(100%+--spacing(3.5))] -mt-1 w-[calc(100%+--spacing(2.5))] duration-[1.5s] focus-within:transition-none hover:transition-none touch:pointer-events-auto pointer-events-none [mask-image:linear-gradient(to_right,black_33%,transparent_66%)] [mask-size:300%_100%] [mask-position:100%_0%] motion-safe:transition-[mask-position] group-hover/turn-messages:pointer-events-auto group-hover/turn-messages:[mask-position:0_0] group-focus-within/turn-messages:pointer-events-auto group-focus-within/turn-messages:[mask-position:0_0] has-data-[state=open]:pointer-events-auto has-data-[state=open]:[mask-position:0_0]"
+                              role="group"
+                              tabindex="-1"
+                              style="mask-position: 0% 0%"
+                            >
+                              <button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Copy response"
+                                data-testid="copy-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#ce3544"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Good response"
+                                aria-pressed="false"
+                                data-testid="good-response-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#51753c"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Bad response"
+                                aria-pressed="false"
+                                data-testid="bad-response-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#2126ae"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Add to project sources"
+                                data-testid="project-save-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#a8b882"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><span class="" data-state="closed"
+                                ><button
+                                  type="button"
+                                  id="radix-_r_35t_"
+                                  aria-haspopup="menu"
+                                  aria-expanded="false"
+                                  data-state="closed"
+                                  class="cursor-pointer touch:px-2.5 text-token-text-secondary hover:bg-token-bg-secondary h-[30px] rounded-md px-1.5"
+                                  aria-label="Switch model"
+                                >
+                                  <div class="flex items-center">
+                                    <svg
+                                      xmlns="http://www.w3.org/2000/svg"
+                                      width="20"
+                                      height="20"
+                                      aria-hidden="true"
+                                      class="icon"
+                                    >
+                                      <use
+                                        href="/cdn/assets/sprites-core-b2090418.svg#ec66f0"
+                                        fill="currentColor"
+                                      ></use>
+                                    </svg>
+                                  </div></button></span
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary touch:w-10 flex h-8 w-8 items-center justify-center rounded-lg"
+                                aria-label="More actions"
+                                type="button"
+                                id="radix-_r_337_"
+                                aria-haspopup="menu"
+                                aria-expanded="false"
+                                data-state="closed"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="20"
+                                  height="20"
+                                  aria-hidden="true"
+                                  class="icon"
+                                >
+                                  <use
+                                    href="/cdn/assets/sprites-core-b2090418.svg#f6d0e2"
+                                    fill="currentColor"
+                                  ></use>
+                                </svg></button
+                              ><button
+                                class="group/footnote bg-token-bg-primary hover:bg-token-bg-tertiary dark:bg-transparent! dark:hover:bg-token-bg-tertiary! flex w-fit items-center gap-1.5 rounded-3xl py-1.5 ps-3 pe-3"
+                                aria-label="Sources"
+                                style="opacity: 1"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="20"
+                                  height="20"
+                                  aria-hidden="true"
+                                  data-rtl-flip=""
+                                  class="icon-sm text-token-text-secondary scale-120"
+                                >
+                                  <use
+                                    href="/cdn/assets/sprites-core-b2090418.svg#1fa93b"
+                                    fill="currentColor"
+                                  ></use>
+                                </svg>
+                                <div
+                                  class="text-token-text-secondary mt-[-1px] text-[13px] font-medium"
+                                >
+                                  Sources
+                                </div>
+                              </button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <span class="sr-only"><br /></span>
+                    </section>
+                    <div class="contents"></div>
+                  </div>
+                </div>
+                <div
+                  class=""
+                  data-turn-id-container="12c331ec-c538-4cc2-9cec-8f23eee02be9"
+                  data-is-intersecting="true"
+                >
+                  <div class="relative w-full overflow-visible">
+                    <section
+                      class="text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-(--header-height)"
+                      dir="auto"
+                      data-turn-id="12c331ec-c538-4cc2-9cec-8f23eee02be9"
+                      data-turn-id-container="12c331ec-c538-4cc2-9cec-8f23eee02be9"
+                      data-testid="conversation-turn-3"
+                      data-scroll-anchor="false"
+                      data-turn="user"
+                    >
+                      <h4 class="sr-only select-none">You said:</h4>
+                      <div
+                        class="text-base my-auto mx-auto pt-12 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)"
+                      >
+                        <div
+                          class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col"
+                        >
+                          <div class="flex max-w-full flex-col gap-4 grow">
+                            <div
+                              data-message-author-role="user"
+                              data-message-id="12c331ec-c538-4cc2-9cec-8f23eee02be9"
+                              dir="auto"
+                              class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1"
+                            >
+                              <div
+                                class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start"
+                              >
+                                <div
+                                  class="flex flex-col w-fit max-w-(--user-chat-width,70%) items-start self-end rtl:items-end rtl:self-start"
+                                >
+                                  <div
+                                    class="user-message-bubble-color corner-superellipse/0.98 relative min-w-0 overflow-hidden rounded-[22px] px-4 py-2.5 leading-6 w-full"
+                                  >
+                                    <div
+                                      data-custom-highlighting-behavior="boundary"
+                                      class="A_HxFq_root"
+                                      data-testid="collapsible-user-message-root"
+                                    >
+                                      <input
+                                        id="_r_35q_"
+                                        aria-controls="_r_35p_"
+                                        class="A_HxFq_toggleCheckbox"
+                                        data-testid="collapsible-user-message-toggle-checkbox"
+                                        type="checkbox"
+                                      />
+                                      <div
+                                        id="_r_35p_"
+                                        data-testid="collapsible-user-message-content"
+                                        class="A_HxFq_content"
+                                      >
+                                        <div
+                                          class="max-w-full min-w-0 [overflow-wrap:anywhere] whitespace-pre-wrap"
+                                        >
+                                          cấu trúc trên có trả về kết quả giống
+                                          nhau sau mỗi lần tôi chạy lại hay
+                                          không?
+                                        </div>
+                                      </div>
+                                      <label
+                                        for="_r_35q_"
+                                        class="A_HxFq_toggleControl select-none"
+                                        data-testid="collapsible-user-message-toggle"
+                                        ><span class="A_HxFq_showMoreLabel"
+                                          >Show more</span
+                                        ><span class="A_HxFq_showLessLabel"
+                                          >Show less</span
+                                        ><svg
+                                          xmlns="http://www.w3.org/2000/svg"
+                                          width="16"
+                                          height="16"
+                                          aria-hidden="true"
+                                          class="A_HxFq_toggleIcon"
+                                        >
+                                          <use
+                                            href="/cdn/assets/sprites-core-b2090418.svg#ba3792"
+                                            fill="currentColor"
+                                          ></use></svg
+                                      ></label>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="z-0 flex justify-end">
+                            <div
+                              aria-label="Your message actions"
+                              class="touch:-me-2 touch:-ms-3.5 -ms-2.5 -me-1 flex flex-wrap items-center gap-y-4 p-1 select-none focus-within:transition-none hover:transition-none touch:pointer-events-auto touch:opacity-100 duration-300 group-hover/turn-messages:delay-300 pointer-events-none opacity-0 motion-safe:transition-opacity group-hover/turn-messages:pointer-events-auto group-hover/turn-messages:opacity-100 group-focus-within/turn-messages:pointer-events-auto group-focus-within/turn-messages:opacity-100 has-data-[state=open]:pointer-events-auto has-data-[state=open]:opacity-100"
+                              role="group"
+                              tabindex="-1"
+                              style="mask-position: 0% 0%"
+                            >
+                              <button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Copy message"
+                                data-testid="copy-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#ce3544"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Edit message"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#6d87e1"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span>
+                              </button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <span class="sr-only"><br /></span>
+                    </section>
+                    <div class="contents"></div>
+                  </div>
+                </div>
+                <div
+                  class=""
+                  data-turn-id-container="request-WEB:3823da5a-314b-439d-8828-a41ff722d868-1"
+                  data-is-intersecting="true"
+                >
+                  <div class="relative w-full overflow-visible">
+                    <section
+                      class="text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]"
+                      dir="auto"
+                      data-turn-id="request-WEB:3823da5a-314b-439d-8828-a41ff722d868-1"
+                      data-turn-id-container="request-WEB:3823da5a-314b-439d-8828-a41ff722d868-1"
+                      data-testid="conversation-turn-4"
+                      data-scroll-anchor="false"
+                      data-turn="assistant"
+                    >
+                      <h4 class="sr-only select-none">ChatGPT said:</h4>
+                      <div
+                        class="text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)"
+                      >
+                        <div
+                          class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn"
+                        >
+                          <div class="flex max-w-full flex-col gap-4 grow">
+                            <div
+                              data-message-author-role="assistant"
+                              data-message-id="eb716f1a-a795-496f-9e3f-9193d164731e"
+                              dir="auto"
+                              data-message-model-slug="gpt-5-5"
+                              class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1"
+                              data-turn-start-message="true"
+                              tabindex="0"
+                            >
+                              <div
+                                class="flex w-full flex-col gap-1 empty:hidden"
+                              >
+                                <div
+                                  class="markdown prose dark:prose-invert wrap-break-word w-full dark markdown-new-styling"
+                                >
+                                  <p data-start="0" data-end="134">
+                                    Không hoàn toàn. Với template hiện tại, cấu
+                                    trúc sẽ giống nhau nhưng nội dung được AI
+                                    chuẩn hoá có thể khác nhau giữa các lần chạy
+                                    vì:
+                                  </p>
+                                  <ul data-start="136" data-end="290">
+                                    <li data-start="136" data-end="158">
+                                      <p data-start="138" data-end="158">
+                                        AI có tính suy diễn.
+                                      </p>
+                                    </li>
+                                    <li data-start="159" data-end="189">
+                                      <p data-start="161" data-end="189">
+                                        AI có thể đổi cách diễn đạt.
+                                      </p>
+                                    </li>
+                                    <li data-start="190" data-end="219">
+                                      <p data-start="192" data-end="219">
+                                        AI có thể nhóm ý khác nhau.
+                                      </p>
+                                    </li>
+                                    <li data-start="220" data-end="256">
+                                      <p data-start="222" data-end="256">
+                                        AI có thể đổi tên section/concept.
+                                      </p>
+                                    </li>
+                                    <li data-start="257" data-end="290">
+                                      <p data-start="259" data-end="290">
+                                        AI có thể thêm hoặc bớt detail.
+                                      </p>
+                                    </li>
+                                  </ul>
+                                  <p data-start="292" data-end="316">
+                                    Nếu mục tiêu của bạn là:
+                                  </p>
+                                  <ul data-start="318" data-end="459">
+                                    <li data-start="318" data-end="341">
+                                      <p data-start="320" data-end="341">
+                                        lưu knowledge ổn định
+                                      </p>
+                                    </li>
+                                    <li data-start="342" data-end="361">
+                                      <p data-start="344" data-end="361">
+                                        diff file dễ dàng
+                                      </p>
+                                    </li>
+                                    <li data-start="362" data-end="372">
+                                      <p data-start="364" data-end="372">
+                                        sync Git
+                                      </p>
+                                    </li>
+                                    <li data-start="373" data-end="401">
+                                      <p data-start="375" data-end="401">
+                                        indexing cho RAG/vector DB
+                                      </p>
+                                    </li>
+                                    <li data-start="402" data-end="423">
+                                      <p data-start="404" data-end="423">
+                                        reproducible output
+                                      </p>
+                                    </li>
+                                    <li data-start="424" data-end="459">
+                                      <p data-start="426" data-end="459">
+                                        deterministic document generation
+                                      </p>
+                                    </li>
+                                  </ul>
+                                  <p data-start="461" data-end="504">
+                                    thì cần thiết kế
+                                    <code data-start="478" data-end="492"
+                                      >abx.template</code
+                                    >
+                                    theo hướng:
+                                  </p>
+                                  <ol data-start="506" data-end="633">
+                                    <li data-start="506" data-end="521">
+                                      <p data-start="509" data-end="521">
+                                        Fixed schema
+                                      </p>
+                                    </li>
+                                    <li data-start="522" data-end="547">
+                                      <p data-start="525" data-end="547">
+                                        Fixed section ordering
+                                      </p>
+                                    </li>
+                                    <li data-start="548" data-end="577">
+                                      <p data-start="551" data-end="577">
+                                        Strict normalization rules
+                                      </p>
+                                    </li>
+                                    <li data-start="578" data-end="597">
+                                      <p data-start="581" data-end="597">
+                                        Canonical naming
+                                      </p>
+                                    </li>
+                                    <li data-start="598" data-end="633">
+                                      <p data-start="601" data-end="633">
+                                        Không cho AI “sáng tạo cấu trúc”
+                                      </p>
+                                    </li>
+                                  </ol>
+                                  <p data-start="635" data-end="691">
+                                    Bạn nên chuyển sang dạng deterministic
+                                    template như sau:
+                                  </p>
+                                  <pre
+                                    class="overflow-visible! px-0!"
+                                    data-start="693"
+                                    data-end="1534"
+                                  ><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>Markdown</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span># DOCUMENT</span><br><br><span>## 1. DOCUMENT_ID</span><br><span>&gt; Generated deterministic id</span><br><br><span>## 2. TITLE</span><br><span>&gt; Canonical title generated from content</span><br><br><span>## 3. SOURCE</span><br><br><span>### 3.1 URL</span><br><span>### 3.2 PLATFORM</span><br><span>### 3.3 AUTHOR</span><br><span>### 3.4 PUBLISHED_AT</span><br><span>### 3.5 COLLECTED_AT</span><br><br><span>---</span><br><br><span>## 4. CLASSIFICATION</span><br><br><span>### 4.1 DOMAIN</span><br><span>&gt; backend / mobile / devops / ai / testing</span><br><br><span>### 4.2 CONTENT_TYPE</span><br><span>&gt; tutorial / article / note / issue / architecture</span><br><br><span>### 4.3 TAGS</span><br><span>- tag_a</span><br><span>- tag_b</span><br><br><span>---</span><br><br><span>## 5. SUMMARY</span><br><br><span>### 5.1 SHORT_SUMMARY</span><br><span>&gt; max 300 chars</span><br><br><span>### 5.2 KEY_POINTS</span><br><span>1.</span><br><span>2.</span><br><span>3.</span><br><br><span>---</span><br><br><span>## 6. STANDARDIZED_CONTENT</span><br><br><span>### 6.1 PROBLEM</span><br><span>&gt; normalized problem statement</span><br><br><span>### 6.2 SOLUTION</span><br><span>&gt; normalized solution</span><br><br><span>### 6.3 IMPLEMENTATION</span><br><span>&gt; implementation details</span><br><br><span>### 6.4 ADVANTAGES</span><br><span>- item</span><br><br><span>### 6.5 LIMITATIONS</span><br><span>- item</span><br><br><span>### 6.6 BEST_PRACTICES</span><br><span>- item</span><br><br><span>### 6.7 EXAMPLES</span><br><br><span>#### EXAMPLE_1</span><br><span>```text id="z91jtw"</span><br><span>example here</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="" style="width: 100%; transform: none;"></div></div></div></div></div></pre>
+                                  <hr data-start="1536" data-end="1539" />
+                                  <h2 data-start="1541" data-end="1558">
+                                    7. RAW_CONTENT
+                                  </h2>
+                                  <pre
+                                    class="overflow-visible! px-0!"
+                                    data-start="1560"
+                                    data-end="1599"
+                                  ><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>raw</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>FULL RAW CONTENT</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="" style="width: 100%; transform: none;"></div></div></div></div></div></pre>
+                                  <pre
+                                    class="overflow-visible! px-0!"
+                                    data-start="1600"
+                                    data-end="2640"
+                                  ><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"><button class="flex gap-1 items-center select-none pointer-events-auto py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div><div class="relative"><div class="pe-11 pt-3" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><br><span>Để đảm bảo “mỗi lần chạy ra gần giống nhau”, bạn cần thêm rule vận hành:</span><br><br><span># Normalization Rules</span><br><br><span>## Rule 1 — Fixed Heading</span><br><span>Không được tạo heading mới ngoài template.</span><br><br><span>## Rule 2 — Stable Ordering</span><br><span>Luôn giữ nguyên thứ tự mục.</span><br><br><span>## Rule 3 — Canonical Naming</span><br><span>Ví dụ:</span><br><span>- "iOS Mock API"</span><br><span>- "Mock API for iOS"</span><br><span>- "API Mocking on iPhone"</span><br><br><span>=&gt; phải normalize thành:</span><br><span>`iOS API Mocking`</span><br><br><span>## Rule 4 — Bullet Style</span><br><span>Luôn dùng:</span><br><span>- unordered list cho tags</span><br><span>- ordered list cho workflow</span><br><br><span>## Rule 5 — No Creative Rewriting</span><br><span>Không viết lại theo phong cách tự nhiên.</span><br><span>Ưu tiên concise + stable wording.</span><br><br><span>## Rule 6 — Keep Raw Untouched</span><br><span>Raw content không được modify.</span><br><br><span>## Rule 7 — Deterministic Summary</span><br><span>Summary phải:</span><br><span>- max length cố định</span><br><span>- số bullet cố định</span><br><span>- format cố định</span><br><br><span>Nếu bạn muốn mức ổn định cao hơn nữa, bạn nên bổ sung:</span><br><br><span>- `DOCUMENT_HASH`</span><br><span>- `CONTENT_HASH`</span><br><span>- `NORMALIZATION_VERSION`</span><br><span>- `EXTRACTION_RULE_VERSION`</span><br><br><span>Ví dụ:</span><br><br><span>```markdown id="h73a0r"</span><br><span>## 1. METADATA</span><br><br><span>### 1.1 DOCUMENT_HASH</span><br><span>### 1.2 CONTENT_HASH</span><br><span>### 1.3 TEMPLATE_VERSION</span><br><span>### 1.4 NORMALIZATION_VERSION</span></code></pre></div></div></div></div></div></div></div></div></div><div class=""><div class="" style="width: 100%; transform: none;"></div></div></div></div></div></pre>
+                                  <p data-start="2642" data-end="2685">
+                                    Khi đó hệ thống của bạn sẽ rất phù hợp cho:
+                                  </p>
+                                  <ul data-start="2687" data-end="2879">
+                                    <li data-start="2687" data-end="2706">
+                                      <p data-start="2689" data-end="2706">
+                                        AI knowledge base
+                                      </p>
+                                    </li>
+                                    <li data-start="2707" data-end="2724">
+                                      <p data-start="2709" data-end="2724">
+                                        semantic search
+                                      </p>
+                                    </li>
+                                    <li data-start="2725" data-end="2740">
+                                      <p data-start="2727" data-end="2740">
+                                        internal wiki
+                                      </p>
+                                    </li>
+                                    <li data-start="2741" data-end="2755">
+                                      <p data-start="2743" data-end="2755">
+                                        RAG pipeline
+                                      </p>
+                                    </li>
+                                    <li data-start="2756" data-end="2781">
+                                      <p data-start="2758" data-end="2781">
+                                        Git-based documentation
+                                      </p>
+                                    </li>
+                                    <li data-start="2782" data-end="2809">
+                                      <p data-start="2784" data-end="2809">
+                                        auto-sync document system
+                                      </p>
+                                    </li>
+                                    <li data-start="2810" data-end="2833">
+                                      <p data-start="2812" data-end="2833">
+                                        AI memory persistence
+                                      </p>
+                                    </li>
+                                    <li data-start="2834" data-end="2858">
+                                      <p data-start="2836" data-end="2858">
+                                        document deduplication
+                                      </p>
+                                    </li>
+                                    <li data-start="2859" data-end="2879">
+                                      <p data-start="2861" data-end="2879">
+                                        content versioning
+                                      </p>
+                                    </li>
+                                  </ul>
+                                  <p
+                                    data-start="2881"
+                                    data-end="2960"
+                                    data-is-last-node=""
+                                    data-is-only-node=""
+                                  >
+                                    Đây là hướng mà các hệ thống knowledge
+                                    engineering production-grade thường làm.
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="z-0 flex min-h-[46px] justify-start">
+                            <div
+                              aria-label="Response actions"
+                              class="touch:-me-2 touch:-ms-3.5 -ms-2.5 -me-1 flex flex-wrap items-center gap-y-4 p-1 select-none touch:w-[calc(100%+--spacing(3.5))] -mt-1 w-[calc(100%+--spacing(2.5))] duration-[1.5s] focus-within:transition-none hover:transition-none touch:pointer-events-auto pointer-events-none [mask-image:linear-gradient(to_right,black_33%,transparent_66%)] [mask-size:300%_100%] [mask-position:100%_0%] motion-safe:transition-[mask-position] group-hover/turn-messages:pointer-events-auto group-hover/turn-messages:[mask-position:0_0] group-focus-within/turn-messages:pointer-events-auto group-focus-within/turn-messages:[mask-position:0_0] has-data-[state=open]:pointer-events-auto has-data-[state=open]:[mask-position:0_0]"
+                              role="group"
+                              tabindex="-1"
+                              style="mask-position: 0% 0%"
+                            >
+                              <button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Copy response"
+                                data-testid="copy-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#ce3544"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Good response"
+                                aria-pressed="false"
+                                data-testid="good-response-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#51753c"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Bad response"
+                                aria-pressed="false"
+                                data-testid="bad-response-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#2126ae"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                                aria-label="Add to project sources"
+                                data-testid="project-save-turn-action-button"
+                                data-state="closed"
+                              >
+                                <span
+                                  class="flex items-center justify-center touch:w-10 h-8 w-8"
+                                  ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="20"
+                                    height="20"
+                                    aria-hidden="true"
+                                    class="icon"
+                                  >
+                                    <use
+                                      href="/cdn/assets/sprites-core-b2090418.svg#a8b882"
+                                      fill="currentColor"
+                                    ></use></svg
+                                ></span></button
+                              ><span class="" data-state="closed"
+                                ><button
+                                  type="button"
+                                  id="radix-_r_36d_"
+                                  aria-haspopup="menu"
+                                  aria-expanded="false"
+                                  data-state="closed"
+                                  class="cursor-pointer touch:px-2.5 text-token-text-secondary hover:bg-token-bg-secondary h-[30px] rounded-md px-1.5"
+                                  aria-label="Switch model"
+                                >
+                                  <div class="flex items-center">
+                                    <svg
+                                      xmlns="http://www.w3.org/2000/svg"
+                                      width="20"
+                                      height="20"
+                                      aria-hidden="true"
+                                      class="icon"
+                                    >
+                                      <use
+                                        href="/cdn/assets/sprites-core-b2090418.svg#ec66f0"
+                                        fill="currentColor"
+                                      ></use>
+                                    </svg>
+                                  </div></button></span
+                              ><button
+                                class="text-token-text-secondary hover:bg-token-bg-secondary touch:w-10 flex h-8 w-8 items-center justify-center rounded-lg"
+                                aria-label="More actions"
+                                type="button"
+                                id="radix-_r_36g_"
+                                aria-haspopup="menu"
+                                aria-expanded="false"
+                                data-state="closed"
+                              >
+                                <svg
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  width="20"
+                                  height="20"
+                                  aria-hidden="true"
+                                  class="icon"
+                                >
+                                  <use
+                                    href="/cdn/assets/sprites-core-b2090418.svg#f6d0e2"
+                                    fill="currentColor"
+                                  ></use>
+                                </svg>
+                              </button>
+                            </div>
+                          </div>
+                          <div class="mt-3 w-full empty:hidden">
+                            <div class="text-center"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </section>
+                    <div class="contents"></div>
+                  </div>
+                </div>
+              </div>
+              <div
+                aria-hidden="true"
+                class="pointer-events-none -mt-px h-px translate-y-[calc(var(--scroll-root-safe-area-inset-bottom)-14*var(--spacing))]"
+              ></div>
+              <div
+                class="pointer-events-none translate-y-(--scroll-root-safe-area-inset-bottom) R6Vx5W_threadScrollVars min-h-(--gutter-remaining-height,0px) group-data-stream-active/scroll-root:h-[calc(var(--thread-response-height)-16*var(--spacing))]"
+                style="--gutter-remaining-height: -3222.8905639648438px"
+              ></div>
+            </div>
+          </div>
+          <div
+            id="thread-bottom-container"
+            class="sticky bottom-0 z-10 group/thread-bottom-container relative isolate w-full basis-auto has-data-has-thread-error:pt-2 has-data-has-thread-error:[box-shadow:var(--sharp-edge-bottom-shadow)] md:border-transparent md:pt-0 dark:border-white/20 md:dark:border-transparent print:hidden content-fade single-line"
+          >
+            <div
+              class="relative mx-auto h-0"
+              style="--thread-scroll-to-bottom-banner-offset: 0px"
+            >
+              <div
+                class="flex h-0 items-end justify-center motion-safe:transition-all motion-safe:delay-300 motion-safe:duration-300 group-[:not([data-scroll-from-end])]/scroll-root:scale-50 group-[:not([data-scroll-from-end])]/scroll-root:translate-y-2 group-[:not([data-scroll-from-end])]/scroll-root:opacity-0 group-[:not([data-scroll-from-end])]/scroll-root:pointer-events-none group-[:not([data-scroll-from-end])]/scroll-root:duration-100 group-[:not([data-scroll-from-end])]/scroll-root:delay-0 absolute start-1/2 z-10 -translate-x-1/2 bottom-[calc(100%+6*var(--spacing)+var(--thread-scroll-to-bottom-banner-offset,0px))]"
+              >
+                <button
+                  aria-hidden="true"
+                  tabindex="-1"
+                  class="relative flex h-8 w-8 cursor-pointer items-center justify-center overflow-hidden rounded-full outline-hidden select-none btn-secondary bg-token-bg-primary/65! hover:bg-token-main-surface-secondary/75! shadow-short box-content backdrop-blur-[2px] backdrop-filter sm:shadow-md dark:shadow-none! group-data-stream-active/scroll-root:squircle *:absolute *:inset-0 *:m-auto group-data-stream-active/scroll-root:w-10 motion-safe:transition-[width] motion-safe:duration-120 motion-safe:ease-out *:motion-safe:transition-opacity *:motion-safe:duration-120 *:motion-safe:ease-out absolute start-1/2 z-10 -translate-x-1/2 bottom-[calc(100%+6*var(--spacing)+var(--thread-scroll-to-bottom-banner-offset,0px))]"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    aria-hidden="true"
+                    class="icon opacity-100 group-data-stream-active/scroll-root:opacity-0"
+                  >
+                    <use
+                      href="/cdn/assets/sprites-core-b2090418.svg#ac89a7"
+                      fill="currentColor"
+                    ></use></svg
+                  ><span
+                    aria-hidden="true"
+                    class="*:bg-token-text-primary/70 absolute inset-0 flex items-center justify-center gap-0.75 *:h-1 *:w-1 *:rounded-full opacity-0 group-data-stream-active/scroll-root:opacity-100"
+                    ><span class="e33vkq_waveDot"></span
+                    ><span class="e33vkq_waveDot"></span
+                    ><span class="e33vkq_waveDot"></span
+                  ></span>
+                </button>
+              </div>
+            </div>
+            <div>
+              <div
+                class="text-base mx-auto [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)"
+              >
+                <div>
+                  <div
+                    class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 mb-[var(--thread-component-gap,1rem)]"
+                  >
+                    <div class="w-full">
+                      <div class="flex justify-center empty:hidden"></div>
+                      <div
+                        class="pointer-events-auto relative z-1 flex h-(--composer-container-height,100%) max-w-full flex-(--composer-container-flex,1) flex-col"
+                      >
+                        <div
+                          class="absolute start-0 end-0 bottom-full z-20"
+                        ></div>
+                        <form
+                          class="group/composer w-full"
+                          data-type="unified-composer"
+                          style="view-transition-name: var(--vt-composer)"
+                        >
+                          <div class="hidden">
+                            <input
+                              multiple=""
+                              tabindex="-1"
+                              id="upload-files"
+                              type="file"
+                              style="
+                                border: 0px;
+                                clip: rect(0px, 0px, 0px, 0px);
+                                clip-path: inset(50%);
+                                height: 1px;
+                                margin: 0px -1px -1px 0px;
+                                overflow: hidden;
+                                padding: 0px;
+                                position: absolute;
+                                width: 1px;
+                                white-space: nowrap;
+                              "
+                            />
+                          </div>
+                          <div class="">
+                            <div
+                              class="bg-token-bg-primary dark:bg-token-bg-elevated-primary dark-oled:bg-token-bg-primary corner-superellipse/1.1 relative cursor-text overflow-clip bg-clip-padding p-2.5 contain-inline-size motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-in-out grid grid-cols-[auto_1fr_auto] [grid-template-areas:'header_header_header'_'leading_primary_trailing'_'._footer_.'] group-data-expanded/composer:[grid-template-areas:'header_header_header'_'primary_primary_primary'_'leading_footer_trailing'] max-sm:[grid-template-areas:'header_header_header'_'primary_primary_primary'_'leading_footer_trailing'] shadow-short-composer"
+                              data-composer-surface="true"
+                              style="
+                                border-radius: 28px;
+                                transform: none;
+                                transform-origin: 50% 50% 0px;
+                              "
+                            >
+                              <div
+                                class="[grid-area:leading]"
+                                style="
+                                  transform: none;
+                                  transform-origin: 50% 50% 0px;
+                                "
+                              >
+                                <span class="flex" data-state="closed"
+                                  ><button
+                                    type="button"
+                                    class="composer-btn"
+                                    data-testid="composer-plus-btn"
+                                    aria-label="Add files and more"
+                                    id="composer-plus-btn"
+                                    aria-haspopup="menu"
+                                    aria-expanded="false"
+                                    data-state="closed"
+                                  >
+                                    <svg
+                                      xmlns="http://www.w3.org/2000/svg"
+                                      width="20"
+                                      height="20"
+                                      aria-hidden="true"
+                                      class="icon"
+                                    >
+                                      <use
+                                        href="/cdn/assets/sprites-core-b2090418.svg#6be74c"
+                                        fill="currentColor"
+                                      ></use>
+                                    </svg></button
+                                ></span>
+                              </div>
+                              <div
+                                class="-my-2.5 flex overflow-x-hidden px-1.5 [grid-area:primary] group-data-expanded/composer:mb-0 group-data-expanded/composer:px-2.5 min-h-14 items-center"
+                                style="
+                                  transform: none;
+                                  transform-origin: 50% 50% 0px;
+                                "
+                              >
+                                <div
+                                  class="wcDTda_prosemirror-parent text-token-text-primary max-h-[max(30svh,5rem)] max-h-52 min-h-[var(--deep-research-composer-extra-height,unset)] flex-1 overflow-auto [scrollbar-width:thin] default-browser vertical-scroll-fade-mask"
+                                >
+                                  <textarea
+                                    class="wcDTda_fallbackTextarea"
+                                    name="prompt-textarea"
+                                    placeholder="Ask anything"
+                                    aria-label="Chat with ChatGPT"
+                                    data-virtualkeyboard="true"
+                                    style="display: none"
+                                  ></textarea>
+                                  <script nonce="">
+                                    window.__oai_logHTML
+                                      ? window.__oai_logHTML()
+                                      : (window.__oai_SSR_HTML =
+                                          window.__oai_SSR_HTML || Date.now());
+                                    requestAnimationFrame(function () {
+                                      window.__oai_logTTI
+                                        ? window.__oai_logTTI()
+                                        : (window.__oai_SSR_TTI =
+                                            window.__oai_SSR_TTI || Date.now());
+                                    });
+                                  </script>
+                                  <div
+                                    contenteditable="true"
+                                    translate="no"
+                                    class="ProseMirror"
+                                    id="prompt-textarea"
+                                    data-virtualkeyboard="true"
+                                    role="textbox"
+                                    aria-multiline="true"
+                                    aria-label="Chat with ChatGPT"
+                                  >
+                                    <p
+                                      data-placeholder="Ask anything"
+                                      class="placeholder"
+                                    >
+                                      <br class="ProseMirror-trailingBreak" />
+                                    </p>
+                                  </div>
+                                </div>
+                              </div>
+                              <div
+                                class="flex items-center gap-1.5 [grid-area:trailing]"
+                                style="
+                                  transform: none;
+                                  transform-origin: 50% 50% 0px;
+                                "
+                              >
+                                <div
+                                  class="relative ms-1 flex items-center gap-1.5"
+                                >
+                                  <div>
+                                    <span class="" data-state="closed"
+                                      ><button
+                                        type="button"
+                                        class="__composer-pill __composer-pill--neutral group/pill"
+                                        data-tone="neutral"
+                                        id="radix-_r_323_"
+                                        aria-haspopup="menu"
+                                        aria-expanded="false"
+                                        data-state="closed"
+                                      >
+                                        <span
+                                          class="max-w-40 truncate [[data-collapse-labels]_&amp;]:sr-only"
+                                          >Instant</span
+                                        ><svg
+                                          xmlns="http://www.w3.org/2000/svg"
+                                          width="16"
+                                          height="16"
+                                          aria-hidden="true"
+                                          class="icon-sm -me-0.5 h-3.5 w-3.5 text-token-text-tertiary"
+                                          inert=""
+                                        >
+                                          <use
+                                            href="/cdn/assets/sprites-core-b2090418.svg#ba3792"
+                                            fill="currentColor"
+                                          ></use>
+                                        </svg></button
+                                    ></span>
+                                  </div>
+                                </div>
+                                <div class="ms-auto flex items-center gap-1.5">
+                                  <div
+                                    id="_r_326_"
+                                    popover="hint"
+                                    role="tooltip"
+                                    class="fixed inset-s-[anchor(center)] inset-e-auto top-[calc(anchor(bottom)+var(--spacing))] bottom-auto h-fit -translate-x-1/2 [position-try-fallbacks:flip-block] overflow-visible bg-transparent z-50"
+                                    style="position-anchor: --anchor-_r_326_"
+                                  ></div>
+                                  <button
+                                    aria-label="Start dictation"
+                                    type="button"
+                                    class="composer-btn h-9 min-h-9 w-9 min-w-9"
+                                    aria-describedby="_r_326_"
+                                    interestfor="_r_326_"
+                                    style="anchor-name: --anchor-_r_326_"
+                                  >
+                                    <svg
+                                      xmlns="http://www.w3.org/2000/svg"
+                                      width="20"
+                                      height="20"
+                                      aria-label=""
+                                      class="icon"
+                                      font-size="inherit"
+                                    >
+                                      <use
+                                        href="/cdn/assets/sprites-core-b2090418.svg#29f921"
+                                        fill="currentColor"
+                                      ></use>
+                                    </svg>
+                                  </button>
+                                  <div>
+                                    <div class="inline-flex">
+                                      <div>
+                                        <div
+                                          id="_r_360_"
+                                          popover="hint"
+                                          role="tooltip"
+                                          class="fixed inset-s-[anchor(center)] inset-e-auto top-[calc(anchor(bottom)+var(--spacing))] bottom-auto h-fit -translate-x-1/2 [position-try-fallbacks:flip-block] overflow-visible bg-transparent z-50"
+                                          style="
+                                            position-anchor: --anchor-_r_360_;
+                                          "
+                                        ></div>
+                                        <button
+                                          aria-describedby="_r_360_"
+                                          interestfor="_r_360_"
+                                          type="button"
+                                          aria-label="Start Voice"
+                                          class="composer-submit-button-color text-submit-btn-text keyboard-focused:focus-ring relative flex h-9 w-9 items-center justify-center rounded-full transition-colors hover:opacity-70 disabled:text-[#f4f4f4] disabled:opacity-30"
+                                          style="
+                                            anchor-name: --anchor-_r_360_;
+                                            view-transition-name: var(
+                                              --vt-composer-speech-button
+                                            );
+                                          "
+                                        >
+                                          <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            width="20"
+                                            height="20"
+                                            aria-hidden="true"
+                                            class="h-5 w-5"
+                                          >
+                                            <use
+                                              href="/cdn/assets/sprites-core-b2090418.svg#f8aa74"
+                                              fill="currentColor"
+                                            ></use>
+                                          </svg>
+                                        </button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </form>
+                      </div>
+                      <input
+                        class="sr-only select-none"
+                        tabindex="-1"
+                        aria-hidden="true"
+                        id="upload-photos"
+                        accept="image/*"
+                        multiple=""
+                        type="file"
+                      /><input
+                        class="sr-only select-none"
+                        tabindex="-1"
+                        aria-hidden="true"
+                        id="upload-camera"
+                        accept="image/*"
+                        capture="environment"
+                        multiple=""
+                        type="file"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="-mt-4 text-token-text-secondary dark-oled:text-token-text-tertiary relative w-full overflow-hidden text-center text-xs [view-transition-name:var(--vt-disclaimer)] md:px-[60px]"
+              style="height: auto; opacity: 1; transform: none"
+            >
+              <div
+                class="text-base mx-auto [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)"
+              >
+                <div
+                  class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1"
+                >
+                  <div
+                    class="select-none active:select-auto data-has-range-start:select-auto flex min-h-8 w-full items-center justify-center p-2 text-xs"
+                  >
+                    <div
+                      class="text-token-text-secondary dark-oled:text-token-text-tertiary pointer-events-auto"
+                    >
+                      <div>
+                        ChatGPT can make mistakes. Check important info. See
+                        <a
+                          class="text-token-text-secondary decoration-token-text-secondary dark-oled:text-token-text-tertiary dark-oled:decoration-token-text-tertiary cursor-pointer underline"
+                          >Cookie Preferences</a
+                        >.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+                              data-message-id="32c9c14a-9a99-4c6b-b3b3-737fd32b0416" dir="auto"
+                              data-message-model-slug="gpt-5-5"
+                              class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1">
+                              <div class="flex w-full flex-col gap-1 empty:hidden">
+                                <div
+                                  class="markdown prose dark:prose-invert wrap-break-word w-full dark markdown-new-styling">
+                                  <pre class="overflow-visible! px-0!" data-start="0"
+                                    data-end="1373"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>Markdown</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span># abx.template</span><br><br><span>## 1. Metadata</span><br><br><span>### 1.1 Title</span><br><span>&gt; Tên chuẩn hoá của tài liệu / chủ đề được lưu</span><br><br><span>### 1.2 Source</span><br><span>- URL:</span><br><span>- Platform:</span><br><span>- Collected At:</span><br><span>- Language:</span><br><br><span>### 1.3 Author Information</span><br><span>- Author Name:</span><br><span>- Author Profile:</span><br><span>- Organization / Company:</span><br><span>- Published Date:</span><br><br><span>### 1.4 Tags</span><br><span>- #tag-1</span><br><span>- #tag-2</span><br><br><span>---</span><br><br><span>## 2. Usage Context</span><br><br><span>### 2.1 Use Cases</span><br><span>&gt; Template này được sử dụng khi nào</span><br><br><span>Ví dụ:</span><br><span>- Chuẩn hoá nội dung từ bài viết chia sẻ kỹ thuật</span><br><span>- Lưu lại knowledge base nội bộ</span><br><span>- Tổng hợp nghiên cứu từ nhiều nguồn</span><br><span>- Chuyển đổi raw notes thành tài liệu chuẩn</span><br><span>- Làm tài liệu onboarding hoặc reference</span><br><br><span>### 2.2 Target Audience</span><br><span>- Developer</span><br><span>- QA</span><br><span>- DevOps</span><br><span>- Product Team</span><br><span>- Internal Knowledge Sharing</span><br><br><span>### 2.3 Expected Output</span><br><span>&gt; Sau khi chuẩn hoá cần đạt được gì</span><br><br><span>Ví dụ:</span><br><span>- Nội dung dễ đọc</span><br><span>- Có cấu trúc rõ ràng</span><br><span>- Có thể tìm kiếm lại</span><br><span>- Có thể tái sử dụng cho AI / RAG / Search</span><br><br><span>---</span><br><br><span>## 3. Description</span><br><br><span>### 3.1 Summary</span><br><span>&gt; Mô tả ngắn gọn về nội dung</span><br><br><span>### 3.2 Key Topics</span><br><span>- Topic 1</span><br><span>- Topic 2</span><br><span>- Topic 3</span><br><br><span>### 3.3 Important Notes</span><br><span>- Note 1</span><br><span>- Note 2</span><br><br><span>---</span><br><br><span>## 4. Standardized Content</span><br><br><span>### 4.1 Problem / Context</span><br><span>&gt; Vấn đề hoặc bối cảnh được đề cập</span><br><br><span>### 4.2 Main Concepts</span><br><span>&gt; Các ý chính được chuẩn hoá từ raw content</span><br><br><span>#### 4.2.1 Concept A</span><br><span>- Giải thích</span><br><span>- Ý nghĩa</span><br><span>- Ví dụ</span><br><br><span>#### 4.2.2 Concept B</span><br><span>- Giải thích</span><br><span>- Ý nghĩa</span><br><span>- Ví dụ</span><br><br><span>### 4.3 Workflow / Process</span><br><br><span>```text</span><br><span>Step 1</span><br><span>  -&gt; Step 2</span><br><span>      -&gt; Step 3</span></code></pre>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                  </div>
+                </div>
+              </div>
+              <div class="">
+                <div class="" style="width: 100%; transform: none;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </pre>
+        <h3 data-start="1375" data-end="1397">4.4 Best Practices</h3>
+        <ul data-start="1398" data-end="1423">
+          <li data-start="1398" data-end="1410">
+            <p data-start="1400" data-end="1410">Practice 1</p>
+          </li>
+          <li data-start="1411" data-end="1423">
+            <p data-start="1413" data-end="1423">Practice 2</p>
+          </li>
+        </ul>
+        <h3 data-start="1425" data-end="1452">4.5 Risks / Limitations</h3>
+        <ul data-start="1453" data-end="1470">
+          <li data-start="1453" data-end="1461">
+            <p data-start="1455" data-end="1461">Risk 1</p>
+          </li>
+          <li data-start="1462" data-end="1470">
+            <p data-start="1464" data-end="1470">Risk 2</p>
+          </li>
+        </ul>
+        <h3 data-start="1472" data-end="1513">4.6 Recommended Architecture / Design</h3>
+        <blockquote data-start="1514" data-end="1561">
+          <p data-start="1516" data-end="1561">Kiến trúc hoặc cách triển khai được chuẩn hoá</p>
+        </blockquote>
+        <h3 data-start="1563" data-end="1593">4.7 Example Implementation</h3>
+        <h4 data-start="1595" data-end="1609">Example 1</h4>
+        <pre class="overflow-visible! px-0!" data-start="1610"
+          data-end="1635"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>Bash</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span class="ͼt"># sample code</span></code></pre>
+      </div>
+  </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="">
+  <div class="" style="width: 100%; transform: none;"></div>
+</div>
+</div>
+</div>
+</div>
+</pre>
+<h4 data-start="1637" data-end="1651">Example 2</h4>
+<pre class="overflow-visible! px-0!" data-start="1652"
+  data-end="1684"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>JSON</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>{</span><br><span>  "sample": </span><span class="ͼy">true</span><br><span>}</span></code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="">
+  <div class="" style="width: 100%; transform: none;"></div>
+</div>
+</div>
+</div>
+</div>
+</pre>
+<h3 data-start="1686" data-end="1705">4.8 Final Notes</h3>
+<blockquote data-start="1706" data-end="1734">
+  <p data-start="1708" data-end="1734">Kết luận hoặc đề xuất thêm</p>
+</blockquote>
+<hr data-start="1736" data-end="1739">
+<h2 data-start="1741" data-end="1758">5. Raw Content</h2>
+<h3 data-start="1760" data-end="1791">5.1 Original Shared Content</h3>
+<blockquote data-start="1792" data-end="1831">
+  <p data-start="1794" data-end="1831">Nội dung raw được thu thập nguyên bản</p>
+</blockquote>
+<pre class="overflow-visible! px-0!" data-start="1833"
+  data-end="1866"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>raw</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>PASTE RAW CONTENT HERE</span></code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="">
+  <div class="" style="width: 100%; transform: none;"></div>
+</div>
+</div>
+</div>
+</div>
+</pre>
+<h3 data-start="1868" data-end="1897">5.2 Additional References</h3>
+<ul data-start="1898" data-end="1913">
+  <li data-start="1898" data-end="1905">
+    <p data-start="1900" data-end="1905">Ref 1</p>
+  </li>
+  <li data-start="1906" data-end="1913">
+    <p data-start="1908" data-end="1913">Ref 2</p>
+  </li>
+</ul>
+<h3 data-start="1915" data-end="1939">5.3 Extraction Notes</h3>
+<blockquote data-start="1940" data-end="1993">
+  <p data-start="1942" data-end="1993">Ghi chú trong quá trình thu thập hoặc parse dữ liệu</p>
+</blockquote>
+<hr data-start="1995" data-end="1998">
+<pre class="overflow-visible! px-0!" data-start="1999" data-end="2002"
+  data-is-last-node=""><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"><button class="flex gap-1 items-center select-none pointer-events-auto py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div><div class="relative"><div class="pe-11 pt-3" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code></code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="">
+  <div class="" style="width: 100%; transform: none;"></div>
+</div>
+</div>
+</div>
+</div>
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div class="z-0 flex min-h-[46px] justify-start">
+  <div aria-label="Response actions"
+    class="touch:-me-2 touch:-ms-3.5 -ms-2.5 -me-1 flex flex-wrap items-center gap-y-4 p-1 select-none touch:w-[calc(100%+--spacing(3.5))] -mt-1 w-[calc(100%+--spacing(2.5))] duration-[1.5s] focus-within:transition-none hover:transition-none touch:pointer-events-auto pointer-events-none [mask-image:linear-gradient(to_right,black_33%,transparent_66%)] [mask-size:300%_100%] [mask-position:100%_0%] motion-safe:transition-[mask-position] group-hover/turn-messages:pointer-events-auto group-hover/turn-messages:[mask-position:0_0] group-focus-within/turn-messages:pointer-events-auto group-focus-within/turn-messages:[mask-position:0_0] has-data-[state=open]:pointer-events-auto has-data-[state=open]:[mask-position:0_0]"
+    role="group" tabindex="-1" style="mask-position: 0% 0%;"><button
+      class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg" aria-label="Copy response"
+      data-testid="copy-turn-action-button" data-state="closed"><span
+        class="flex items-center justify-center touch:w-10 h-8 w-8"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+          height="20" aria-hidden="true" class="icon">
+          <use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use>
+        </svg></span></button><button class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+      aria-label="Good response" aria-pressed="false" data-testid="good-response-turn-action-button"
+      data-state="closed"><span class="flex items-center justify-center touch:w-10 h-8 w-8"><svg
+          xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon">
+          <use href="/cdn/assets/sprites-core-b2090418.svg#51753c" fill="currentColor"></use>
+        </svg></span></button><button class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+      aria-label="Bad response" aria-pressed="false" data-testid="bad-response-turn-action-button"
+      data-state="closed"><span class="flex items-center justify-center touch:w-10 h-8 w-8"><svg
+          xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon">
+          <use href="/cdn/assets/sprites-core-b2090418.svg#2126ae" fill="currentColor"></use>
+        </svg></span></button><button class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+      aria-label="Add to project sources" data-testid="project-save-turn-action-button" data-state="closed"><span
+        class="flex items-center justify-center touch:w-10 h-8 w-8"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+          height="20" aria-hidden="true" class="icon">
+          <use href="/cdn/assets/sprites-core-b2090418.svg#a8b882" fill="currentColor"></use>
+        </svg></span></button><span class="" data-state="closed"><button type="button" id="radix-_r_35t_"
+        aria-haspopup="menu" aria-expanded="false" data-state="closed"
+        class="cursor-pointer touch:px-2.5 text-token-text-secondary hover:bg-token-bg-secondary h-[30px] rounded-md px-1.5"
+        aria-label="Switch model">
+        <div class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true"
+            class="icon">
+            <use href="/cdn/assets/sprites-core-b2090418.svg#ec66f0" fill="currentColor"></use>
+          </svg></div>
+      </button></span><button
+      class="text-token-text-secondary hover:bg-token-bg-secondary touch:w-10 flex h-8 w-8 items-center justify-center rounded-lg"
+      aria-label="More actions" type="button" id="radix-_r_337_" aria-haspopup="menu" aria-expanded="false"
+      data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true"
+        class="icon">
+        <use href="/cdn/assets/sprites-core-b2090418.svg#f6d0e2" fill="currentColor"></use>
+      </svg></button><button
+      class="group/footnote bg-token-bg-primary hover:bg-token-bg-tertiary dark:bg-transparent! dark:hover:bg-token-bg-tertiary! flex w-fit items-center gap-1.5 rounded-3xl py-1.5 ps-3 pe-3"
+      aria-label="Sources" style="opacity: 1;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+        aria-hidden="true" data-rtl-flip="" class="icon-sm text-token-text-secondary scale-120">
+        <use href="/cdn/assets/sprites-core-b2090418.svg#1fa93b" fill="currentColor"></use>
+      </svg>
+      <div class="text-token-text-secondary mt-[-1px] text-[13px] font-medium">Sources</div>
+    </button></div>
+</div>
+</div>
+</div><span class="sr-only"><br></span></section>
+<div class="contents"></div>
+</div>
+</div>
+<div class="" data-turn-id-container="12c331ec-c538-4cc2-9cec-8f23eee02be9" data-is-intersecting="true">
+  <div class="relative w-full overflow-visible">
+    <section
+      class="text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-(--header-height)"
+      dir="auto" data-turn-id="12c331ec-c538-4cc2-9cec-8f23eee02be9"
+      data-turn-id-container="12c331ec-c538-4cc2-9cec-8f23eee02be9" data-testid="conversation-turn-3"
+      data-scroll-anchor="false" data-turn="user">
+      <h4 class="sr-only select-none">You said:</h4>
+      <div
+        class="text-base my-auto mx-auto pt-12 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)">
+        <div
+          class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col">
+          <div class="flex max-w-full flex-col gap-4 grow">
+            <div data-message-author-role="user" data-message-id="12c331ec-c538-4cc2-9cec-8f23eee02be9" dir="auto"
+              class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1">
+              <div class="flex w-full flex-col gap-1 empty:hidden items-end rtl:items-start">
+                <div
+                  class="flex flex-col w-fit max-w-(--user-chat-width,70%) items-start self-end rtl:items-end rtl:self-start">
+                  <div
+                    class="user-message-bubble-color corner-superellipse/0.98 relative min-w-0 overflow-hidden rounded-[22px] px-4 py-2.5 leading-6 w-full">
+                    <div data-custom-highlighting-behavior="boundary" class="A_HxFq_root"
+                      data-testid="collapsible-user-message-root"><input id="_r_35q_" aria-controls="_r_35p_"
+                        class="A_HxFq_toggleCheckbox" data-testid="collapsible-user-message-toggle-checkbox"
+                        type="checkbox">
+                      <div id="_r_35p_" data-testid="collapsible-user-message-content" class="A_HxFq_content">
+                        <div class="max-w-full min-w-0 [overflow-wrap:anywhere] whitespace-pre-wrap">cấu trúc trên có
+                          trả về kết quả giống nhau sau mỗi lần tôi chạy lại hay không?</div>
+                      </div><label for="_r_35q_" class="A_HxFq_toggleControl select-none"
+                        data-testid="collapsible-user-message-toggle"><span class="A_HxFq_showMoreLabel">Show
+                          more</span><span class="A_HxFq_showLessLabel">Show less</span><svg
+                          xmlns="http://www.w3.org/2000/svg" width="16" height="16" aria-hidden="true"
+                          class="A_HxFq_toggleIcon">
+                          <use href="/cdn/assets/sprites-core-b2090418.svg#ba3792" fill="currentColor"></use>
+                        </svg></label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="z-0 flex justify-end">
+            <div aria-label="Your message actions"
+              class="touch:-me-2 touch:-ms-3.5 -ms-2.5 -me-1 flex flex-wrap items-center gap-y-4 p-1 select-none focus-within:transition-none hover:transition-none touch:pointer-events-auto touch:opacity-100 duration-300 group-hover/turn-messages:delay-300 pointer-events-none opacity-0 motion-safe:transition-opacity group-hover/turn-messages:pointer-events-auto group-hover/turn-messages:opacity-100 group-focus-within/turn-messages:pointer-events-auto group-focus-within/turn-messages:opacity-100 has-data-[state=open]:pointer-events-auto has-data-[state=open]:opacity-100"
+              role="group" tabindex="-1" style="mask-position: 0% 0%;"><button
+                class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg" aria-label="Copy message"
+                data-testid="copy-turn-action-button" data-state="closed"><span
+                  class="flex items-center justify-center touch:w-10 h-8 w-8"><svg xmlns="http://www.w3.org/2000/svg"
+                    width="20" height="20" aria-hidden="true" class="icon">
+                    <use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use>
+                  </svg></span></button><button class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+                aria-label="Edit message" data-state="closed"><span
+                  class="flex items-center justify-center touch:w-10 h-8 w-8"><svg xmlns="http://www.w3.org/2000/svg"
+                    width="20" height="20" aria-hidden="true" class="icon">
+                    <use href="/cdn/assets/sprites-core-b2090418.svg#6d87e1" fill="currentColor"></use>
+                  </svg></span></button></div>
+          </div>
+        </div>
+      </div><span class="sr-only"><br></span>
+    </section>
+    <div class="contents"></div>
+  </div>
+</div>
+<div class="" data-turn-id-container="request-WEB:3823da5a-314b-439d-8828-a41ff722d868-1" data-is-intersecting="true">
+  <div class="relative w-full overflow-visible">
+    <section
+      class="text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]"
+      dir="auto" data-turn-id="request-WEB:3823da5a-314b-439d-8828-a41ff722d868-1"
+      data-turn-id-container="request-WEB:3823da5a-314b-439d-8828-a41ff722d868-1" data-testid="conversation-turn-4"
+      data-scroll-anchor="false" data-turn="assistant">
+      <h4 class="sr-only select-none">ChatGPT said:</h4>
+      <div
+        class="text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)">
+        <div
+          class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn">
+          <div class="flex max-w-full flex-col gap-4 grow">
+            <div data-message-author-role="assistant" data-message-id="eb716f1a-a795-496f-9e3f-9193d164731e" dir="auto"
+              data-message-model-slug="gpt-5-5"
+              class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1"
+              data-turn-start-message="true" tabindex="0">
+              <div class="flex w-full flex-col gap-1 empty:hidden">
+                <div class="markdown prose dark:prose-invert wrap-break-word w-full dark markdown-new-styling">
+                  <p data-start="0" data-end="134">Không hoàn toàn. Với template hiện tại, cấu trúc sẽ giống nhau nhưng
+                    nội dung được AI chuẩn hoá có thể khác nhau giữa các lần chạy vì:</p>
+                  <ul data-start="136" data-end="290">
+                    <li data-start="136" data-end="158">
+                      <p data-start="138" data-end="158">AI có tính suy diễn.</p>
+                    </li>
+                    <li data-start="159" data-end="189">
+                      <p data-start="161" data-end="189">AI có thể đổi cách diễn đạt.</p>
+                    </li>
+                    <li data-start="190" data-end="219">
+                      <p data-start="192" data-end="219">AI có thể nhóm ý khác nhau.</p>
+                    </li>
+                    <li data-start="220" data-end="256">
+                      <p data-start="222" data-end="256">AI có thể đổi tên section/concept.</p>
+                    </li>
+                    <li data-start="257" data-end="290">
+                      <p data-start="259" data-end="290">AI có thể thêm hoặc bớt detail.</p>
+                    </li>
+                  </ul>
+                  <p data-start="292" data-end="316">Nếu mục tiêu của bạn là:</p>
+                  <ul data-start="318" data-end="459">
+                    <li data-start="318" data-end="341">
+                      <p data-start="320" data-end="341">lưu knowledge ổn định</p>
+                    </li>
+                    <li data-start="342" data-end="361">
+                      <p data-start="344" data-end="361">diff file dễ dàng</p>
+                    </li>
+                    <li data-start="362" data-end="372">
+                      <p data-start="364" data-end="372">sync Git</p>
+                    </li>
+                    <li data-start="373" data-end="401">
+                      <p data-start="375" data-end="401">indexing cho RAG/vector DB</p>
+                    </li>
+                    <li data-start="402" data-end="423">
+                      <p data-start="404" data-end="423">reproducible output</p>
+                    </li>
+                    <li data-start="424" data-end="459">
+                      <p data-start="426" data-end="459">deterministic document generation</p>
+                    </li>
+                  </ul>
+                  <p data-start="461" data-end="504">thì cần thiết kế <code data-start="478"
+                      data-end="492">abx.template</code> theo hướng:</p>
+                  <ol data-start="506" data-end="633">
+                    <li data-start="506" data-end="521">
+                      <p data-start="509" data-end="521">Fixed schema</p>
+                    </li>
+                    <li data-start="522" data-end="547">
+                      <p data-start="525" data-end="547">Fixed section ordering</p>
+                    </li>
+                    <li data-start="548" data-end="577">
+                      <p data-start="551" data-end="577">Strict normalization rules</p>
+                    </li>
+                    <li data-start="578" data-end="597">
+                      <p data-start="581" data-end="597">Canonical naming</p>
+                    </li>
+                    <li data-start="598" data-end="633">
+                      <p data-start="601" data-end="633">Không cho AI “sáng tạo cấu trúc”</p>
+                    </li>
+                  </ol>
+                  <p data-start="635" data-end="691">Bạn nên chuyển sang dạng deterministic template như sau:</p>
+                  <pre class="overflow-visible! px-0!" data-start="693"
+                    data-end="1534"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>Markdown</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span># DOCUMENT</span><br><br><span>## 1. DOCUMENT_ID</span><br><span>&gt; Generated deterministic id</span><br><br><span>## 2. TITLE</span><br><span>&gt; Canonical title generated from content</span><br><br><span>## 3. SOURCE</span><br><br><span>### 3.1 URL</span><br><span>### 3.2 PLATFORM</span><br><span>### 3.3 AUTHOR</span><br><span>### 3.4 PUBLISHED_AT</span><br><span>### 3.5 COLLECTED_AT</span><br><br><span>---</span><br><br><span>## 4. CLASSIFICATION</span><br><br><span>### 4.1 DOMAIN</span><br><span>&gt; backend / mobile / devops / ai / testing</span><br><br><span>### 4.2 CONTENT_TYPE</span><br><span>&gt; tutorial / article / note / issue / architecture</span><br><br><span>### 4.3 TAGS</span><br><span>- tag_a</span><br><span>- tag_b</span><br><br><span>---</span><br><br><span>## 5. SUMMARY</span><br><br><span>### 5.1 SHORT_SUMMARY</span><br><span>&gt; max 300 chars</span><br><br><span>### 5.2 KEY_POINTS</span><br><span>1.</span><br><span>2.</span><br><span>3.</span><br><br><span>---</span><br><br><span>## 6. STANDARDIZED_CONTENT</span><br><br><span>### 6.1 PROBLEM</span><br><span>&gt; normalized problem statement</span><br><br><span>### 6.2 SOLUTION</span><br><span>&gt; normalized solution</span><br><br><span>### 6.3 IMPLEMENTATION</span><br><span>&gt; implementation details</span><br><br><span>### 6.4 ADVANTAGES</span><br><span>- item</span><br><br><span>### 6.5 LIMITATIONS</span><br><span>- item</span><br><br><span>### 6.6 BEST_PRACTICES</span><br><span>- item</span><br><br><span>### 6.7 EXAMPLES</span><br><br><span>#### EXAMPLE_1</span><br><span>```text id="z91jtw"</span><br><span>example here</span></code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+</div>
+</div>
+<div class="">
+  <div class="" style="width: 100%; transform: none;"></div>
+</div>
+</div>
+</div>
+</div>
+</pre>
+<hr data-start="1536" data-end="1539">
+<h2 data-start="1541" data-end="1558">7. RAW_CONTENT</h2>
+<pre class="overflow-visible! px-0!" data-start="1560"
+  data-end="1599"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="sticky top-(--sticky-padding-top) z-2 select-none"><div class="flex w-full items-center justify-between py-1.5 ps-4 pe-1.5 font-sans md:ps-5 bg-token-bg-elevated-secondary"><div class="flex max-w-[75%] min-w-0 cursor-default items-center text-sm font-medium justify-self-start text-token-text-primary"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-sm me-2.5 shrink-0"><use href="/cdn/assets/sprites-core-b2090418.svg#e45ab3" fill="currentColor"></use></svg>raw</div><div class="flex flex-row items-center gap-0.5 justify-self-end"><button class="flex gap-1 items-center select-none py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div></div></div><div class="pointer-events-none absolute inset-x-4 top-12 bottom-4"><div class="pointer-events-none sticky z-40 shrink-0 z-1!" style="top: calc(calc(var(--sticky-padding-top) + 48px) - 1px * 3); margin-bottom: calc(-4px); height: calc(4px); mask-image: linear-gradient(transparent 25%, white 75%);"><div class="sticky bg-token-border-light" style="top: calc(var(--sticky-padding-top) + 48px); height: 1px;"></div></div></div><div class="relative"><div class="" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><span>FULL RAW CONTENT</span></code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="">
+  <div class="" style="width: 100%; transform: none;"></div>
+</div>
+</div>
+</div>
+</div>
+</pre>
+<pre class="overflow-visible! px-0!" data-start="1600"
+  data-end="2640"><div class="relative w-full mt-4 mb-1"><div class=""><div class="relative"><div class="h-full min-h-0 min-w-0"><div class="h-full min-h-0 min-w-0" style="width: 100%; transform: none;"><div class="border border-token-border-light border-radius-3xl corner-superellipse/1.1 rounded-3xl"><div class="h-full w-full border-radius-3xl bg-token-bg-elevated-secondary corner-superellipse/1.1 overflow-clip rounded-3xl lxnfua_clipPathFallback"><div class="pointer-events-none absolute end-1.5 top-1 z-2 md:end-2 md:top-1"><button class="flex gap-1 items-center select-none pointer-events-auto py-2 text-sm font-medium hover:bg-black/5 dark:hover:bg-white/10 size-9 rounded-full px-2" aria-label="Copy" data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon-md"><use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use></svg></button></div><div class="relative"><div class="pe-11 pt-3" style="transform: none;"><div class="relative z-0 flex max-w-full"><div id="code-block-viewer" dir="ltr" class="q9tKkq_viewer cm-editor z-10 light:cm-light dark:cm-light flex h-full w-full flex-col items-stretch ͼs ͼ16"><div class="cm-scroller"><pre class="cm-content q9tKkq_readonly m-0"><code><br><span>Để đảm bảo “mỗi lần chạy ra gần giống nhau”, bạn cần thêm rule vận hành:</span><br><br><span># Normalization Rules</span><br><br><span>## Rule 1 — Fixed Heading</span><br><span>Không được tạo heading mới ngoài template.</span><br><br><span>## Rule 2 — Stable Ordering</span><br><span>Luôn giữ nguyên thứ tự mục.</span><br><br><span>## Rule 3 — Canonical Naming</span><br><span>Ví dụ:</span><br><span>- "iOS Mock API"</span><br><span>- "Mock API for iOS"</span><br><span>- "API Mocking on iPhone"</span><br><br><span>=&gt; phải normalize thành:</span><br><span>`iOS API Mocking`</span><br><br><span>## Rule 4 — Bullet Style</span><br><span>Luôn dùng:</span><br><span>- unordered list cho tags</span><br><span>- ordered list cho workflow</span><br><br><span>## Rule 5 — No Creative Rewriting</span><br><span>Không viết lại theo phong cách tự nhiên.</span><br><span>Ưu tiên concise + stable wording.</span><br><br><span>## Rule 6 — Keep Raw Untouched</span><br><span>Raw content không được modify.</span><br><br><span>## Rule 7 — Deterministic Summary</span><br><span>Summary phải:</span><br><span>- max length cố định</span><br><span>- số bullet cố định</span><br><span>- format cố định</span><br><br><span>Nếu bạn muốn mức ổn định cao hơn nữa, bạn nên bổ sung:</span><br><br><span>- `DOCUMENT_HASH`</span><br><span>- `CONTENT_HASH`</span><br><span>- `NORMALIZATION_VERSION`</span><br><span>- `EXTRACTION_RULE_VERSION`</span><br><br><span>Ví dụ:</span><br><br><span>```markdown id="h73a0r"</span><br><span>## 1. METADATA</span><br><br><span>### 1.1 DOCUMENT_HASH</span><br><span>### 1.2 CONTENT_HASH</span><br><span>### 1.3 TEMPLATE_VERSION</span><br><span>### 1.4 NORMALIZATION_VERSION</span></code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="">
+  <div class="" style="width: 100%; transform: none;"></div>
+</div>
+</div>
+</div>
+</div>
+</pre>
+<p data-start="2642" data-end="2685">Khi đó hệ thống của bạn sẽ rất phù hợp cho:</p>
+<ul data-start="2687" data-end="2879">
+  <li data-start="2687" data-end="2706">
+    <p data-start="2689" data-end="2706">AI knowledge base</p>
+  </li>
+  <li data-start="2707" data-end="2724">
+    <p data-start="2709" data-end="2724">semantic search</p>
+  </li>
+  <li data-start="2725" data-end="2740">
+    <p data-start="2727" data-end="2740">internal wiki</p>
+  </li>
+  <li data-start="2741" data-end="2755">
+    <p data-start="2743" data-end="2755">RAG pipeline</p>
+  </li>
+  <li data-start="2756" data-end="2781">
+    <p data-start="2758" data-end="2781">Git-based documentation</p>
+  </li>
+  <li data-start="2782" data-end="2809">
+    <p data-start="2784" data-end="2809">auto-sync document system</p>
+  </li>
+  <li data-start="2810" data-end="2833">
+    <p data-start="2812" data-end="2833">AI memory persistence</p>
+  </li>
+  <li data-start="2834" data-end="2858">
+    <p data-start="2836" data-end="2858">document deduplication</p>
+  </li>
+  <li data-start="2859" data-end="2879">
+    <p data-start="2861" data-end="2879">content versioning</p>
+  </li>
+</ul>
+<p data-start="2881" data-end="2960" data-is-last-node="" data-is-only-node="">Đây là hướng mà các hệ thống knowledge
+  engineering production-grade thường làm.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="z-0 flex min-h-[46px] justify-start">
+  <div aria-label="Response actions"
+    class="touch:-me-2 touch:-ms-3.5 -ms-2.5 -me-1 flex flex-wrap items-center gap-y-4 p-1 select-none touch:w-[calc(100%+--spacing(3.5))] -mt-1 w-[calc(100%+--spacing(2.5))] duration-[1.5s] focus-within:transition-none hover:transition-none touch:pointer-events-auto pointer-events-none [mask-image:linear-gradient(to_right,black_33%,transparent_66%)] [mask-size:300%_100%] [mask-position:100%_0%] motion-safe:transition-[mask-position] group-hover/turn-messages:pointer-events-auto group-hover/turn-messages:[mask-position:0_0] group-focus-within/turn-messages:pointer-events-auto group-focus-within/turn-messages:[mask-position:0_0] has-data-[state=open]:pointer-events-auto has-data-[state=open]:[mask-position:0_0]"
+    role="group" tabindex="-1" style="mask-position: 0% 0%;"><button
+      class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg" aria-label="Copy response"
+      data-testid="copy-turn-action-button" data-state="closed"><span
+        class="flex items-center justify-center touch:w-10 h-8 w-8"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+          height="20" aria-hidden="true" class="icon">
+          <use href="/cdn/assets/sprites-core-b2090418.svg#ce3544" fill="currentColor"></use>
+        </svg></span></button><button class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+      aria-label="Good response" aria-pressed="false" data-testid="good-response-turn-action-button"
+      data-state="closed"><span class="flex items-center justify-center touch:w-10 h-8 w-8"><svg
+          xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon">
+          <use href="/cdn/assets/sprites-core-b2090418.svg#51753c" fill="currentColor"></use>
+        </svg></span></button><button class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+      aria-label="Bad response" aria-pressed="false" data-testid="bad-response-turn-action-button"
+      data-state="closed"><span class="flex items-center justify-center touch:w-10 h-8 w-8"><svg
+          xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon">
+          <use href="/cdn/assets/sprites-core-b2090418.svg#2126ae" fill="currentColor"></use>
+        </svg></span></button><button class="text-token-text-secondary hover:bg-token-bg-secondary rounded-lg"
+      aria-label="Add to project sources" data-testid="project-save-turn-action-button" data-state="closed"><span
+        class="flex items-center justify-center touch:w-10 h-8 w-8"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+          height="20" aria-hidden="true" class="icon">
+          <use href="/cdn/assets/sprites-core-b2090418.svg#a8b882" fill="currentColor"></use>
+        </svg></span></button><span class="" data-state="closed"><button type="button" id="radix-_r_36d_"
+        aria-haspopup="menu" aria-expanded="false" data-state="closed"
+        class="cursor-pointer touch:px-2.5 text-token-text-secondary hover:bg-token-bg-secondary h-[30px] rounded-md px-1.5"
+        aria-label="Switch model">
+        <div class="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true"
+            class="icon">
+            <use href="/cdn/assets/sprites-core-b2090418.svg#ec66f0" fill="currentColor"></use>
+          </svg></div>
+      </button></span><button
+      class="text-token-text-secondary hover:bg-token-bg-secondary touch:w-10 flex h-8 w-8 items-center justify-center rounded-lg"
+      aria-label="More actions" type="button" id="radix-_r_36g_" aria-haspopup="menu" aria-expanded="false"
+      data-state="closed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true"
+        class="icon">
+        <use href="/cdn/assets/sprites-core-b2090418.svg#f6d0e2" fill="currentColor"></use>
+      </svg></button></div>
+</div>
+<div class="mt-3 w-full empty:hidden">
+  <div class="text-center"></div>
+</div>
+</div>
+</div>
+</section>
+<div class="contents"></div>
+</div>
+</div>
+</div>
+<div aria-hidden="true"
+  class="pointer-events-none -mt-px h-px translate-y-[calc(var(--scroll-root-safe-area-inset-bottom)-14*var(--spacing))]">
+</div>
+<div
+  class="pointer-events-none translate-y-(--scroll-root-safe-area-inset-bottom) R6Vx5W_threadScrollVars min-h-(--gutter-remaining-height,0px) group-data-stream-active/scroll-root:h-[calc(var(--thread-response-height)-16*var(--spacing))]"
+  style="--gutter-remaining-height: -3222.8905639648438px;"></div>
+</div>
+</div>
+<div id="thread-bottom-container"
+  class="sticky bottom-0 z-10 group/thread-bottom-container relative isolate w-full basis-auto has-data-has-thread-error:pt-2 has-data-has-thread-error:[box-shadow:var(--sharp-edge-bottom-shadow)] md:border-transparent md:pt-0 dark:border-white/20 md:dark:border-transparent print:hidden content-fade single-line">
+  <div class="relative mx-auto h-0" style="--thread-scroll-to-bottom-banner-offset: 0px;">
+    <div
+      class="flex h-0 items-end justify-center motion-safe:transition-all motion-safe:delay-300 motion-safe:duration-300 group-[:not([data-scroll-from-end])]/scroll-root:scale-50 group-[:not([data-scroll-from-end])]/scroll-root:translate-y-2 group-[:not([data-scroll-from-end])]/scroll-root:opacity-0 group-[:not([data-scroll-from-end])]/scroll-root:pointer-events-none group-[:not([data-scroll-from-end])]/scroll-root:duration-100 group-[:not([data-scroll-from-end])]/scroll-root:delay-0 absolute start-1/2 z-10 -translate-x-1/2 bottom-[calc(100%+6*var(--spacing)+var(--thread-scroll-to-bottom-banner-offset,0px))]">
+      <button aria-hidden="true" tabindex="-1"
+        class="relative flex h-8 w-8 cursor-pointer items-center justify-center overflow-hidden rounded-full outline-hidden select-none btn-secondary bg-token-bg-primary/65! hover:bg-token-main-surface-secondary/75! shadow-short box-content backdrop-blur-[2px] backdrop-filter sm:shadow-md dark:shadow-none! group-data-stream-active/scroll-root:squircle *:absolute *:inset-0 *:m-auto group-data-stream-active/scroll-root:w-10 motion-safe:transition-[width] motion-safe:duration-120 motion-safe:ease-out *:motion-safe:transition-opacity *:motion-safe:duration-120 *:motion-safe:ease-out absolute start-1/2 z-10 -translate-x-1/2 bottom-[calc(100%+6*var(--spacing)+var(--thread-scroll-to-bottom-banner-offset,0px))]"><svg
+          xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true"
+          class="icon opacity-100 group-data-stream-active/scroll-root:opacity-0">
+          <use href="/cdn/assets/sprites-core-b2090418.svg#ac89a7" fill="currentColor"></use>
+        </svg><span aria-hidden="true"
+          class="*:bg-token-text-primary/70 absolute inset-0 flex items-center justify-center gap-0.75 *:h-1 *:w-1 *:rounded-full opacity-0 group-data-stream-active/scroll-root:opacity-100"><span
+            class="e33vkq_waveDot"></span><span class="e33vkq_waveDot"></span><span
+            class="e33vkq_waveDot"></span></span></button></div>
+  </div>
+  <div>
+    <div
+      class="text-base mx-auto [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)">
+      <div>
+        <div
+          class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 mb-[var(--thread-component-gap,1rem)]">
+          <div class="w-full">
+            <div class="flex justify-center empty:hidden"></div>
+            <div
+              class="pointer-events-auto relative z-1 flex h-(--composer-container-height,100%) max-w-full flex-(--composer-container-flex,1) flex-col">
+              <div class="absolute start-0 end-0 bottom-full z-20"></div>
+              <form class="group/composer w-full" data-type="unified-composer"
+                style="view-transition-name: var(--vt-composer);">
+                <div class="hidden"><input multiple="" tabindex="-1" id="upload-files" type="file"
+                    style="border: 0px; clip: rect(0px, 0px, 0px, 0px); clip-path: inset(50%); height: 1px; margin: 0px -1px -1px 0px; overflow: hidden; padding: 0px; position: absolute; width: 1px; white-space: nowrap;">
+                </div>
+                <div class="">
+                  <div
+                    class="bg-token-bg-primary dark:bg-token-bg-elevated-primary dark-oled:bg-token-bg-primary corner-superellipse/1.1 relative cursor-text overflow-clip bg-clip-padding p-2.5 contain-inline-size motion-safe:transition-colors motion-safe:duration-200 motion-safe:ease-in-out grid grid-cols-[auto_1fr_auto] [grid-template-areas:'header_header_header'_'leading_primary_trailing'_'._footer_.'] group-data-expanded/composer:[grid-template-areas:'header_header_header'_'primary_primary_primary'_'leading_footer_trailing'] max-sm:[grid-template-areas:'header_header_header'_'primary_primary_primary'_'leading_footer_trailing'] shadow-short-composer"
+                    data-composer-surface="true"
+                    style="border-radius: 28px; transform: none; transform-origin: 50% 50% 0px;">
+                    <div class="[grid-area:leading]" style="transform: none; transform-origin: 50% 50% 0px;"><span
+                        class="flex" data-state="closed"><button type="button" class="composer-btn"
+                          data-testid="composer-plus-btn" aria-label="Add files and more" id="composer-plus-btn"
+                          aria-haspopup="menu" aria-expanded="false" data-state="closed"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" class="icon">
+                            <use href="/cdn/assets/sprites-core-b2090418.svg#6be74c" fill="currentColor"></use>
+                          </svg></button></span></div>
+                    <div
+                      class="-my-2.5 flex overflow-x-hidden px-1.5 [grid-area:primary] group-data-expanded/composer:mb-0 group-data-expanded/composer:px-2.5 min-h-14 items-center"
+                      style="transform: none; transform-origin: 50% 50% 0px;">
+                      <div
+                        class="wcDTda_prosemirror-parent text-token-text-primary max-h-[max(30svh,5rem)] max-h-52 min-h-[var(--deep-research-composer-extra-height,unset)] flex-1 overflow-auto [scrollbar-width:thin] default-browser vertical-scroll-fade-mask">
+                        <textarea class="wcDTda_fallbackTextarea" name="prompt-textarea" placeholder="Ask anything"
+                          aria-label="Chat with ChatGPT" data-virtualkeyboard="true" style="display: none;"></textarea>
+                        <script
+                          nonce="">window.__oai_logHTML ? window.__oai_logHTML() : window.__oai_SSR_HTML = window.__oai_SSR_HTML || Date.now(); requestAnimationFrame((function () { window.__oai_logTTI ? window.__oai_logTTI() : window.__oai_SSR_TTI = window.__oai_SSR_TTI || Date.now() }))</script>
+                        <div contenteditable="true" translate="no" class="ProseMirror" id="prompt-textarea"
+                          data-virtualkeyboard="true" role="textbox" aria-multiline="true"
+                          aria-label="Chat with ChatGPT">
+                          <p data-placeholder="Ask anything" class="placeholder"><br class="ProseMirror-trailingBreak">
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-1.5 [grid-area:trailing]"
+                      style="transform: none; transform-origin: 50% 50% 0px;">
+                      <div class="relative ms-1 flex items-center gap-1.5">
+                        <div><span class="" data-state="closed"><button type="button"
+                              class="__composer-pill __composer-pill--neutral group/pill" data-tone="neutral"
+                              id="radix-_r_323_" aria-haspopup="menu" aria-expanded="false" data-state="closed"><span
+                                class="max-w-40 truncate [[data-collapse-labels]_&amp;]:sr-only">Instant</span><svg
+                                xmlns="http://www.w3.org/2000/svg" width="16" height="16" aria-hidden="true"
+                                class="icon-sm -me-0.5 h-3.5 w-3.5 text-token-text-tertiary" inert="">
+                                <use href="/cdn/assets/sprites-core-b2090418.svg#ba3792" fill="currentColor"></use>
+                              </svg></button></span></div>
+                      </div>
+                      <div class="ms-auto flex items-center gap-1.5">
+                        <div id="_r_326_" popover="hint" role="tooltip"
+                          class="fixed inset-s-[anchor(center)] inset-e-auto top-[calc(anchor(bottom)+var(--spacing))] bottom-auto h-fit -translate-x-1/2 [position-try-fallbacks:flip-block] overflow-visible bg-transparent z-50"
+                          style="position-anchor: --anchor-_r_326_;"></div><button aria-label="Start dictation"
+                          type="button" class="composer-btn h-9 min-h-9 w-9 min-w-9" aria-describedby="_r_326_"
+                          interestfor="_r_326_" style="anchor-name: --anchor-_r_326_;"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-label="" class="icon"
+                            font-size="inherit">
+                            <use href="/cdn/assets/sprites-core-b2090418.svg#29f921" fill="currentColor"></use>
+                          </svg></button>
+                        <div>
+                          <div class="inline-flex">
+                            <div>
+                              <div id="_r_360_" popover="hint" role="tooltip"
+                                class="fixed inset-s-[anchor(center)] inset-e-auto top-[calc(anchor(bottom)+var(--spacing))] bottom-auto h-fit -translate-x-1/2 [position-try-fallbacks:flip-block] overflow-visible bg-transparent z-50"
+                                style="position-anchor: --anchor-_r_360_;"></div><button aria-describedby="_r_360_"
+                                interestfor="_r_360_" type="button" aria-label="Start Voice"
+                                class="composer-submit-button-color text-submit-btn-text keyboard-focused:focus-ring relative flex h-9 w-9 items-center justify-center rounded-full transition-colors hover:opacity-70 disabled:text-[#f4f4f4] disabled:opacity-30"
+                                style="anchor-name: --anchor-_r_360_; view-transition-name: var(--vt-composer-speech-button);"><svg
+                                  xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true"
+                                  class="h-5 w-5">
+                                  <use href="/cdn/assets/sprites-core-b2090418.svg#f8aa74" fill="currentColor"></use>
+                                </svg></button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div><input class="sr-only select-none" tabindex="-1" aria-hidden="true" id="upload-photos"
+              accept="image/*" multiple="" type="file"><input class="sr-only select-none" tabindex="-1"
+              aria-hidden="true" id="upload-camera" accept="image/*" capture="environment" multiple="" type="file">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    class="-mt-4 text-token-text-secondary dark-oled:text-token-text-tertiary relative w-full overflow-hidden text-center text-xs [view-transition-name:var(--vt-disclaimer)] md:px-[60px]"
+    style="height: auto; opacity: 1; transform: none;">
+    <div
+      class="text-base mx-auto [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)">
+      <div
+        class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1">
+        <div
+          class="select-none active:select-auto data-has-range-start:select-auto flex min-h-8 w-full items-center justify-center p-2 text-xs">
+          <div class="text-token-text-secondary dark-oled:text-token-text-tertiary pointer-events-auto">
+            <div>ChatGPT can make mistakes. Check important info. See <a
+                class="text-token-text-secondary decoration-token-text-secondary dark-oled:text-token-text-tertiary dark-oled:decoration-token-text-tertiary cursor-pointer underline">Cookie
+                Preferences</a>.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
