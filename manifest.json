@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "description": "Copy ChatGPT conversation history into a structured Markdown format.",
   "permissions": [
-    "clipboardWrite"
+    "clipboardWrite",
+    "clipboardRead"
   ],
   "content_scripts": [
     {

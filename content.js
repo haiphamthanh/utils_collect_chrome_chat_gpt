@@ -44,8 +44,23 @@
     return normalizeText(clone.innerText || clone.textContent || "");
   }
 
+  async function readClipboardText() {
+    const text = await navigator.clipboard.readText();
+    return normalizeText(text);
+  }
+
   function getMessageNode(section, role) {
     return section.querySelector(`[data-message-author-role="${role}"]`);
+  }
+
+  function getAssistantCopyButton(section) {
+    return section.querySelector("[data-testid='copy-turn-action-button']");
+  }
+
+  function delay(ms) {
+    return new Promise((resolve) => {
+      window.setTimeout(resolve, ms);
+    });
   }
 
   function collectTurns() {
@@ -75,31 +90,37 @@
       }
 
       if (turn === "assistant") {
-        const assistantNode =
-          section.querySelector(
-            "[data-message-author-role='assistant'] .markdown",
-          ) || getMessageNode(section, "assistant");
-        const assistantText = extractText(assistantNode);
-
-        if (!assistantText) {
-          return;
-        }
-
         if (!pendingUser) {
-          chats.push({ user: "", assistant: assistantText });
+          chats.push({ user: "", assistant: "", assistantSection: section });
           return;
         }
 
-        if (pendingUser.assistant) {
-          chats.push({ user: "", assistant: assistantText });
+        if (pendingUser.assistantSection) {
+          chats.push({ user: "", assistant: "", assistantSection: section });
           return;
         }
 
-        pendingUser.assistant = assistantText;
+        pendingUser.assistantSection = section;
       }
     });
 
     return chats;
+  }
+
+  async function copyAssistantMarkdown(section) {
+    const button = getAssistantCopyButton(section);
+
+    if (!button) {
+      const assistantNode =
+        section.querySelector(
+          "[data-message-author-role='assistant'] .markdown",
+        ) || getMessageNode(section, "assistant");
+      return extractText(assistantNode);
+    }
+
+    button.click();
+    await delay(400);
+    return readClipboardText();
   }
 
   function formatChat(chat, index) {
@@ -123,11 +144,19 @@
     ].join("\n");
   }
 
-  function buildMarkdown() {
+  async function buildMarkdown() {
     const chats = collectTurns();
 
     if (!chats.length) {
       return "";
+    }
+
+    for (const chat of chats) {
+      if (!chat.assistantSection) {
+        continue;
+      }
+
+      chat.assistant = await copyAssistantMarkdown(chat.assistantSection);
     }
 
     return chats.map(formatChat).join("\n\n");
@@ -135,7 +164,8 @@
 
   async function copyMarkdown() {
     const status = document.getElementById(STATUS_ID);
-    const markdown = buildMarkdown();
+    status.textContent = "Dang thu thap noi dung";
+    const markdown = await buildMarkdown();
 
     if (!markdown) {
       status.textContent = "Khong tim thay chat de copy";
